@@ -44,10 +44,11 @@ def normalized(text: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--denylist', type=Path)
-    parser.add_argument('--report', type=Path, default=ROOT / 'evidence/publication-check.json')
+    parser.add_argument('--report', type=Path)
     parser.add_argument('--for-push', metavar='REMOTE_URL')
     args = parser.parse_args()
     git_dir = Path(git('rev-parse', '--absolute-git-dir').stdout.decode().strip())
+    report_path = args.report or git_dir / 'publication-check.json'
     denylist_path = args.denylist or git_dir / 'publication-denylist.json'
     terms = []
     if denylist_path.is_file():
@@ -165,8 +166,8 @@ def main() -> int:
               'staged_manifest_sha256_excluding_report': manifest.hexdigest(),
               'issues': issues,
               'scope': 'Automated staged-content and reachable-history screening; publication also requires material review and destination verification.'}
-    args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.report.write_text(json.dumps(report, indent=2) + '\n')
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))
     return 0 if not issues else 1
 

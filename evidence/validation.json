@@ -65,8 +65,8 @@
     "exit_code": 0,
     "tests": 10,
     "source_sha256": {
-      "scripts/check_publication.py": "30f564a01b29f878d429635d1c53c14292b5bb5a4a47baa00b21e6b88f5223b6",
-      "scripts/test_publication.py": "f84ee641c8bc8e2803b3c129f73fa983c19c011487ce426f9faf3684d4d5d15d"
+      "scripts/check_publication.py": "2b531d996d8529b2753cb75a8c17a8e5d6e42a1896892f42237feb30a15d7d97",
+      "scripts/test_publication.py": "d00acbaf6f288493d34f83e7045bd2eaad79778f69b7451272e9aaceef384603"
     }
   }
 }

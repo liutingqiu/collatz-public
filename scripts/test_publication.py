@@ -38,7 +38,7 @@ class PublicationTests(unittest.TestCase):
     def check(self, *args):
         proc = subprocess.run([sys.executable, 'scripts/check_publication.py', *args],
                               cwd=self.root, capture_output=True, text=True)
-        report = json.loads((self.root / 'evidence/publication-check.json').read_text())
+        report = json.loads((self.root / '.git/publication-check.json').read_text())
         return proc, report
 
     def test_neutral_staged_content_passes(self):
