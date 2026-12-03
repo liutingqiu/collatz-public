@@ -1,0 +1,15 @@
+'CollatzResearch.convergence_iff_eventual_descent' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.class_one_mod_four_descends' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.no_uniform_descent_bound' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.rawReachesOne_iff_reachesOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.eventual_descent_iff_shift_at_least_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.only_trivial_positive_cycle_at_most_two_odds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResearch.no_positive_cycle_with_three_odds' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.no_positive_cycle_with_four_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.five_box_only' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'CollatzResearch.reachesOne_below_bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'CollatzResearch.mersenne_reachesOne' depends on axioms: [propext, Lean.ofReduceBool]
+'CollatzResearch.shift_two_t_mod_sixteen_seven' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.MeasureCounterexamples.not_every_odd_descends' depends on axioms: [propext, Quot.sound]

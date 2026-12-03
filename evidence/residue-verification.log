@@ -1,0 +1,10 @@
+{
+  "verified": true,
+  "certificate_count": 81119,
+  "frontier_count": 286581,
+  "max_depth": 24,
+  "partition": "disjoint and exhaustive over every residue modulo 2^max_depth",
+  "unresolved_density": "286581/16777216",
+  "all_odd_obstruction_present": true,
+  "scope": "exact finite residue computation, not a proof of Collatz and not Lean-verified"
+}

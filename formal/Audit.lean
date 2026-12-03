@@ -1,0 +1,15 @@
+import CollatzResearch
+
+#print axioms CollatzResearch.convergence_iff_eventual_descent
+#print axioms CollatzResearch.class_one_mod_four_descends
+#print axioms CollatzResearch.no_uniform_descent_bound
+#print axioms CollatzResearch.rawReachesOne_iff_reachesOne
+#print axioms CollatzResearch.eventual_descent_iff_shift_at_least_two
+#print axioms CollatzResearch.only_trivial_positive_cycle_at_most_two_odds
+#print axioms CollatzResearch.no_positive_cycle_with_three_odds
+#print axioms CollatzResearch.no_positive_cycle_with_four_odds
+#print axioms CollatzResearch.five_box_only
+#print axioms CollatzResearch.reachesOne_below_bound
+#print axioms CollatzResearch.mersenne_reachesOne
+#print axioms CollatzResearch.shift_two_t_mod_sixteen_seven
+#print axioms CollatzResearch.MeasureCounterexamples.not_every_odd_descends

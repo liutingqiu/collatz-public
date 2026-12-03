@@ -1,0 +1,17 @@
+.tools/
+.artifacts/
+**/.lake/
+**/__pycache__/
+*.pyc
+*.olean
+*.ilean
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.tar
+*.tar.gz
+*.pdf

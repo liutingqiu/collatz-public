@@ -1,0 +1,11 @@
+test_affine_map_for_every_prefix_through_depth_nine (__main__.LabTests.test_affine_map_for_every_prefix_through_depth_nine) ... ok
+test_exclude_one_not_the_entire_residue_class (__main__.LabTests.test_exclude_one_not_the_entire_residue_class) ... ok
+test_exhaustive_small_partition_and_certified_members (__main__.LabTests.test_exhaustive_small_partition_and_certified_members) ... ok
+test_long_all_odd_prefix (__main__.LabTests.test_long_all_odd_prefix) ... ok
+test_slope_below_one_alone_is_insufficient (__main__.LabTests.test_slope_below_one_alone_is_insufficient) ... ok
+test_strict_descent_excludes_equality (__main__.LabTests.test_strict_descent_excludes_equality) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.030s
+
+OK

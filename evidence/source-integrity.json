@@ -1,0 +1,118 @@
+{
+  "files": [
+    {
+      "path": "formal/CollatzResearch/Basic.lean",
+      "sha256": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
+      "public_sha256": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41"
+    },
+    {
+      "path": "formal/CollatzResearch/Obstruction.lean",
+      "sha256": "9c586297a516ac738165b8ece702fdd28c17cf8a65ea797ea9972825dc9b5124",
+      "public_sha256": "9c586297a516ac738165b8ece702fdd28c17cf8a65ea797ea9972825dc9b5124"
+    },
+    {
+      "path": "formal/CollatzResearch/Syracuse.lean",
+      "sha256": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c",
+      "public_sha256": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c"
+    },
+    {
+      "path": "formal/CollatzResearch/Cycle.lean",
+      "sha256": "0a4d72d1012c29b1236932bdf2153c79755071b2a233e8f4c51b145fe9c2cbdc",
+      "public_sha256": "6c5b17ca71cb1a874a9b4bbdf495e68ef3fb428912191cef2237bde34619a6ff"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleApprox.lean",
+      "sha256": "a9c0958473d57620c238f7a8d5029001350786c071d66c4286628f06dff17c34",
+      "public_sha256": "fe5a8e4bcd6e9e595405c978d18e3cfc42ef8c00183283295e7428ff38012a8c"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleThree.lean",
+      "sha256": "089c5cb5a0932c92dbfd10122f4fa3c3fc87c3aefa79909ef6d370b9480c2a0a",
+      "public_sha256": "089c5cb5a0932c92dbfd10122f4fa3c3fc87c3aefa79909ef6d370b9480c2a0a"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleFour.lean",
+      "sha256": "8810844ff22948bdf575c0011c98f2fa497da961af1dc3cee1c3eb30c0441421",
+      "public_sha256": "8810844ff22948bdf575c0011c98f2fa497da961af1dc3cee1c3eb30c0441421"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleFive.lean",
+      "sha256": "fdfb3ae58c8476c8b51ecb6ee7b2d936127b03d4dc4f90dd24f9c7fc79327e80",
+      "public_sha256": "fdfb3ae58c8476c8b51ecb6ee7b2d936127b03d4dc4f90dd24f9c7fc79327e80"
+    },
+    {
+      "path": "formal/CollatzResearch/Mersenne.lean",
+      "sha256": "1c1e0cf687db1777aac4ae49e55cee01d9ebbbb77a91fa9240cbaa8aee106c9a",
+      "public_sha256": "e5ee806a199779c3a68c5f439368211137736d01cbdfe36c50f40fe247f33e2f"
+    },
+    {
+      "path": "formal/CollatzResearch/ValuationCover.lean",
+      "sha256": "2ac79382ea6ee4fcd55f1ab9d53d13865305d70bf10802271ca294ae7e05cc71",
+      "public_sha256": "2ac79382ea6ee4fcd55f1ab9d53d13865305d70bf10802271ca294ae7e05cc71"
+    },
+    {
+      "path": "formal/CollatzResearch/FiniteRange.lean",
+      "sha256": "f14c6e069c43ee8d7919c21f3aa25a1fee45984ad6def3a820a4e6e348ca3069",
+      "public_sha256": "f14c6e069c43ee8d7919c21f3aa25a1fee45984ad6def3a820a4e6e348ca3069"
+    },
+    {
+      "path": "formal/CollatzResearch/MeasureObstructions.lean",
+      "sha256": "4659821c342dc464be724e6725fb04b412757a646e95dc64d65f5f77f7638b2e",
+      "public_sha256": "4c6f96ac75795a630b305cfbe99593b19233d696057340ec37068999d1d87310"
+    },
+    {
+      "path": "formal/CollatzResearch/ShiftTwo.lean",
+      "sha256": "d72b6c531a73ce74c8169cbb7dc0aed84ffbf79893447852c0671418b5dfbb4b",
+      "public_sha256": "d72b6c531a73ce74c8169cbb7dc0aed84ffbf79893447852c0671418b5dfbb4b"
+    },
+    {
+      "path": "formal/CollatzResearch/ShiftTwoClosed.lean",
+      "sha256": "1bbf3adf8b33c726e1fe11c1e2f7fbbecc1b22732633b87e34ca5eb5302461cb",
+      "public_sha256": "1bbf3adf8b33c726e1fe11c1e2f7fbbecc1b22732633b87e34ca5eb5302461cb"
+    },
+    {
+      "path": "formal/lakefile.lean",
+      "sha256": "66c297531bc1ecffbf847727ea624af8dc5ab506eee6353b0e5dbb401f9bffdb",
+      "public_sha256": "66c297531bc1ecffbf847727ea624af8dc5ab506eee6353b0e5dbb401f9bffdb"
+    },
+    {
+      "path": "formal/lean-toolchain",
+      "sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+      "public_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+    },
+    {
+      "path": "scripts/residue_descent.py",
+      "sha256": "fc648af85d35e0008720c2ad630f8a3ba953c82cf288251b8a067fc4935b3ccc",
+      "public_sha256": "fc648af85d35e0008720c2ad630f8a3ba953c82cf288251b8a067fc4935b3ccc"
+    },
+    {
+      "path": "scripts/verify_certificates.py",
+      "sha256": "34d1f94edb16ebeeba0b279ab482527de8d711d87b457c006326d12003696417",
+      "public_sha256": "34d1f94edb16ebeeba0b279ab482527de8d711d87b457c006326d12003696417"
+    },
+    {
+      "path": "scripts/test_lab.py",
+      "sha256": "3463fe19bb335c19bd06307614afd2d3bc2b5502c5ea8c2388179db2bc94c81f",
+      "public_sha256": "3463fe19bb335c19bd06307614afd2d3bc2b5502c5ea8c2388179db2bc94c81f"
+    }
+  ],
+  "scope": "Selected mathematical sources with explicit namespace and helper-name changes for simultaneous imports. No private repository identifiers are included.",
+  "packaging_changes": [
+    {
+      "path": "formal/CollatzResearch/MeasureObstructions.lean",
+      "change": "Move declarations to the CollatzResearch.MeasureCounterexamples namespace to avoid import collisions."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleApprox.lean",
+      "change": "Move declarations to the CollatzResearch.CycleApproximation namespace to avoid import collisions."
+    },
+    {
+      "path": "formal/CollatzResearch/Mersenne.lean",
+      "change": "Give the Mersenne-specific fuel evaluator and its soundness theorem distinct names."
+    },
+    {
+      "path": "formal/CollatzResearch/Cycle.lean",
+      "change": "Give the cycle-specific iteration lemma a distinct name."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+test_approved_github_identity_can_be_public (__main__.PublicationTests.test_approved_github_identity_can_be_public) ... ok
+test_linked_worktree_uses_its_resolved_git_metadata (__main__.PublicationTests.test_linked_worktree_uses_its_resolved_git_metadata) ... ok
+test_network_address_is_rejected_without_echoing_it (__main__.PublicationTests.test_network_address_is_rejected_without_echoing_it) ... ok
+test_neutral_staged_content_passes (__main__.PublicationTests.test_neutral_staged_content_passes) ... ok
+test_removed_historical_disclosure_is_still_rejected (__main__.PublicationTests.test_removed_historical_disclosure_is_still_rejected) ... ok
+test_reserved_collective_email_in_markdown_passes (__main__.PublicationTests.test_reserved_collective_email_in_markdown_passes) ... ok
+test_sensitive_file_is_rejected_even_when_force_added (__main__.PublicationTests.test_sensitive_file_is_rejected_even_when_force_added) ... ok
+test_staged_email_is_rejected_without_echoing_it (__main__.PublicationTests.test_staged_email_is_rejected_without_echoing_it) ... ok
+test_unapproved_commit_author_is_rejected (__main__.PublicationTests.test_unapproved_commit_author_is_rejected) ... ok
+test_unconfigured_push_destination_is_rejected (__main__.PublicationTests.test_unconfigured_push_destination_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.878s
+
+OK
