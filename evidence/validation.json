@@ -17,6 +17,11 @@
       "log": "axioms.log"
     },
     {
+      "command": "python3 scripts/check_cycle_results.py --lean-bin <toolchain>",
+      "exit_code": 0,
+      "log": "cycle-check.log"
+    },
+    {
       "command": "python3 scripts/test_lab.py",
       "exit_code": 0,
       "log": "python-tests.log"
@@ -38,7 +43,7 @@
     }
   ],
   "source_sha256": {
-    "formal/Audit.lean": "be3e6a279ef602bc0c3796c11384a04e75884e08802b4aa1f4f830282349339c",
+    "formal/Audit.lean": "6826f1217dc2f426e7610992db0a96b7c33758392a6d7a9e04acc6ef357ecb45",
     "formal/CollatzResearch/Basic.lean": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
     "formal/CollatzResearch/Cycle.lean": "6c5b17ca71cb1a874a9b4bbdf495e68ef3fb428912191cef2237bde34619a6ff",
     "formal/CollatzResearch/CycleApprox.lean": "fe5a8e4bcd6e9e595405c978d18e3cfc42ef8c00183283295e7428ff38012a8c",
@@ -46,27 +51,24 @@
     "formal/CollatzResearch/CycleFour.lean": "8810844ff22948bdf575c0011c98f2fa497da961af1dc3cee1c3eb30c0441421",
     "formal/CollatzResearch/CycleThree.lean": "089c5cb5a0932c92dbfd10122f4fa3c3fc87c3aefa79909ef6d370b9480c2a0a",
     "formal/CollatzResearch/FiniteRange.lean": "f14c6e069c43ee8d7919c21f3aa25a1fee45984ad6def3a820a4e6e348ca3069",
+    "formal/CollatzResearch/FiveProduct.lean": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e",
+    "formal/CollatzResearch/FiveShortcut.lean": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111",
+    "formal/CollatzResearch/FiveSumEight.lean": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8",
     "formal/CollatzResearch/MeasureObstructions.lean": "4c6f96ac75795a630b305cfbe99593b19233d696057340ec37068999d1d87310",
     "formal/CollatzResearch/Mersenne.lean": "e5ee806a199779c3a68c5f439368211137736d01cbdfe36c50f40fe247f33e2f",
     "formal/CollatzResearch/Obstruction.lean": "9c586297a516ac738165b8ece702fdd28c17cf8a65ea797ea9972825dc9b5124",
+    "formal/CollatzResearch/OddCycleBridge.lean": "584a04f3ba41a3d9eb07cf92af99fd1ddb9c62b7bb57326db19c139356699a64",
     "formal/CollatzResearch/ShiftTwo.lean": "d72b6c531a73ce74c8169cbb7dc0aed84ffbf79893447852c0671418b5dfbb4b",
     "formal/CollatzResearch/ShiftTwoClosed.lean": "1bbf3adf8b33c726e1fe11c1e2f7fbbecc1b22732633b87e34ca5eb5302461cb",
+    "formal/CollatzResearch/SixSevenOddCycle.lean": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4",
     "formal/CollatzResearch/Syracuse.lean": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c",
     "formal/CollatzResearch/ValuationCover.lean": "2ac79382ea6ee4fcd55f1ab9d53d13865305d70bf10802271ca294ae7e05cc71",
-    "formal/CollatzResearch.lean": "a74553a12b0fe7161b36738c2eefc2acb28b58aff558a658e954d46296a2aae0",
+    "formal/CollatzResearch.lean": "fa510603aefb18af09c52a9a3d92b0cc5bf3ad94b37a3f69fa07a4785373a7a0",
+    "formal/CycleAudit.lean": "f54d8cb37d087c83c578dd170c0fadd06d48754bc0109440bd30d008f190189f",
     "formal/lakefile.lean": "66c297531bc1ecffbf847727ea624af8dc5ab506eee6353b0e5dbb401f9bffdb"
   },
   "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
   "clean_lean_build": true,
   "native_reduction_in_audited_dependencies": true,
-  "python_version": "3.14.4",
-  "publication_followup": {
-    "command": "python3 scripts/test_publication.py",
-    "exit_code": 0,
-    "tests": 10,
-    "source_sha256": {
-      "scripts/check_publication.py": "2b531d996d8529b2753cb75a8c17a8e5d6e42a1896892f42237feb30a15d7d97",
-      "scripts/test_publication.py": "d00acbaf6f288493d34f83e7045bd2eaad79778f69b7451272e9aaceef384603"
-    }
-  }
+  "python_version": "3.14.4"
 }

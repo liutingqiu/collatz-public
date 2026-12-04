@@ -5,6 +5,7 @@
 - `lean-build.log`、`python-tests.log`：经过路径脱敏的实际构建和测试输出。
 - `residue-summary.json`、`residue-verification.json`：重新生成并独立核验的有限深度证书摘要。
 - `source-integrity.json`：整理起点的源码指纹、公开源码指纹与命名调整清单。
+- `cycle-validation.json`、`cycle-rebuild.log`、`cycle-axioms.log`：新增小周期依赖链的干净 `--trust=0` 重建、17 条指定声明的完整公理检查与精确接口边界例。
 
 发布检查报告和私人标识清单保存在本地 Git 元数据目录，不进入公开仓库。`toolchain.log` 保留精确工具链版本，平台字段经过脱敏。
 

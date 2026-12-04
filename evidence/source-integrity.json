@@ -94,6 +94,31 @@
       "path": "scripts/test_lab.py",
       "sha256": "3463fe19bb335c19bd06307614afd2d3bc2b5502c5ea8c2388179db2bc94c81f",
       "public_sha256": "3463fe19bb335c19bd06307614afd2d3bc2b5502c5ea8c2388179db2bc94c81f"
+    },
+    {
+      "path": "formal/CollatzResearch/FiveSumEight.lean",
+      "sha256": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8",
+      "public_sha256": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8"
+    },
+    {
+      "path": "formal/CollatzResearch/FiveProduct.lean",
+      "sha256": "30c0f61be0c4d9bbd677cd640dbb2d55bf9a2e7a920b03cb486df15830825f14",
+      "public_sha256": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e"
+    },
+    {
+      "path": "formal/CollatzResearch/FiveShortcut.lean",
+      "sha256": "7d10b6652cc060da5adb1c1a106021a9c976a8d5c555caa5bbc3121199ad4288",
+      "public_sha256": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111"
+    },
+    {
+      "path": "formal/CollatzResearch/OddCycleBridge.lean",
+      "sha256": "584a04f3ba41a3d9eb07cf92af99fd1ddb9c62b7bb57326db19c139356699a64",
+      "public_sha256": "584a04f3ba41a3d9eb07cf92af99fd1ddb9c62b7bb57326db19c139356699a64"
+    },
+    {
+      "path": "formal/CollatzResearch/SixSevenOddCycle.lean",
+      "sha256": "1c4f24548af94ec39eebc149859ac399ce0ee5523b7d6877134dd049d4d7aad1",
+      "public_sha256": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4"
     }
   ],
   "scope": "Selected mathematical sources with explicit namespace and helper-name changes for simultaneous imports. No private repository identifiers are included.",
@@ -113,6 +138,18 @@
     {
       "path": "formal/CollatzResearch/Cycle.lean",
       "change": "Give the cycle-specific iteration lemma a distinct name."
+    },
+    {
+      "path": "formal/CollatzResearch/FiveProduct.lean",
+      "change": "Qualify the existing project import path; proof bodies and theorem statements are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/FiveShortcut.lean",
+      "change": "Qualify the existing project import path; proof bodies and theorem statements are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/SixSevenOddCycle.lean",
+      "change": "Qualify the existing project import path; proof bodies and theorem statements are unchanged."
     }
   ]
 }

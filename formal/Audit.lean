@@ -13,3 +13,6 @@ import CollatzResearch
 #print axioms CollatzResearch.mersenne_reachesOne
 #print axioms CollatzResearch.shift_two_t_mod_sixteen_seven
 #print axioms CollatzResearch.MeasureCounterexamples.not_every_odd_descends
+#print axioms FiveProductConstruction.no_shortcut_cycle_five_odds
+#print axioms SixSevenOddCycle.no_cycle_exactly_six_odds
+#print axioms SixSevenOddCycle.no_cycle_exactly_seven_odds

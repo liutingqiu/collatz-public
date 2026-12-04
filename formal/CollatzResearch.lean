@@ -12,3 +12,8 @@ import CollatzResearch.FiniteRange
 import CollatzResearch.MeasureObstructions
 import CollatzResearch.ShiftTwo
 import CollatzResearch.ShiftTwoClosed
+import CollatzResearch.FiveSumEight
+import CollatzResearch.FiveProduct
+import CollatzResearch.FiveShortcut
+import CollatzResearch.OddCycleBridge
+import CollatzResearch.SixSevenOddCycle

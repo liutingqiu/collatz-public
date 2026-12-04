@@ -1,16 +1,33 @@
-✔ [2/17] Built CollatzResearch.Basic
-✔ [3/17] Built CollatzResearch.FiniteRange
-✔ [4/17] Built CollatzResearch.MeasureObstructions
-✔ [5/17] Built CollatzResearch.CycleApprox
-✔ [6/17] Built CollatzResearch.Obstruction
-✔ [7/17] Built CollatzResearch.Syracuse
-✔ [8/17] Built CollatzResearch.Mersenne
-✔ [9/17] Built CollatzResearch.ValuationCover
-✔ [10/17] Built CollatzResearch.ShiftTwo
-✔ [11/17] Built CollatzResearch.Cycle
-✔ [12/17] Built CollatzResearch.ShiftTwoClosed
-✔ [13/17] Built CollatzResearch.CycleThree
-✔ [14/17] Built CollatzResearch.CycleFour
-✔ [15/17] Built CollatzResearch.CycleFive
-✔ [16/17] Built CollatzResearch
+✔ [2/22] Built CollatzResearch.Basic
+✔ [3/22] Built CollatzResearch.FiniteRange
+✔ [4/22] Built CollatzResearch.MeasureObstructions
+ℹ [5/22] Built CollatzResearch.FiveSumEight
+info: ././././CollatzResearch/FiveSumEight.lean:50:0: 'FiveProductPreflight.no_positive_composition_sum_eight' depends on axioms: [propext, Quot.sound]
+✔ [6/22] Built CollatzResearch.Obstruction
+✔ [7/22] Built CollatzResearch.CycleApprox
+✔ [8/22] Built CollatzResearch.Syracuse
+✔ [9/22] Built CollatzResearch.Mersenne
+✔ [10/22] Built CollatzResearch.ValuationCover
+✔ [11/22] Built CollatzResearch.ShiftTwo
+✔ [12/22] Built CollatzResearch.Cycle
+✔ [13/22] Built CollatzResearch.OddCycleBridge
+✔ [14/22] Built CollatzResearch.ShiftTwoClosed
+✔ [15/22] Built CollatzResearch.SixSevenOddCycle
+ℹ [16/22] Built CollatzResearch.FiveProduct
+info: ././././CollatzResearch/FiveProduct.lean:145:0: 'FiveProductConstruction.product_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:146:0: 'FiveProductConstruction.exponent_sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:147:0: 'FiveProductConstruction.affine_closing' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:148:0: 'FiveProductConstruction.no_closed_chain_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:149:0: 'FiveProductConstruction.positive_odd_closed_chain_contains_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [17/22] Built CollatzResearch.CycleThree
+ℹ [18/22] Built CollatzResearch.FiveShortcut
+info: ././././CollatzResearch/FiveShortcut.lean:173:0: 'FiveProductConstruction.shortcut_run_interval' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:174:0: 'FiveProductConstruction.no_one_at_length_gt_two' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:175:0: 'FiveProductConstruction.no_five_odds_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:176:0: 'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [19/22] Built CollatzResearch.CycleFour
+✔ [20/22] Built CollatzResearch.CycleFive
+✔ [21/22] Built CollatzResearch
 Build completed successfully.

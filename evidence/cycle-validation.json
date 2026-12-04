@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "clean_dependency_build": true,
+  "trust_level": 0,
+  "compiler_sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+  "source_sha256": {
+    "formal/CollatzResearch/Basic.lean": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
+    "formal/CollatzResearch/Cycle.lean": "6c5b17ca71cb1a874a9b4bbdf495e68ef3fb428912191cef2237bde34619a6ff",
+    "formal/CollatzResearch/FiveSumEight.lean": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8",
+    "formal/CollatzResearch/FiveProduct.lean": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e",
+    "formal/CollatzResearch/FiveShortcut.lean": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111",
+    "formal/CollatzResearch/OddCycleBridge.lean": "584a04f3ba41a3d9eb07cf92af99fd1ddb9c62b7bb57326db19c139356699a64",
+    "formal/CollatzResearch/SixSevenOddCycle.lean": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4",
+    "formal/CycleAudit.lean": "f54d8cb37d087c83c578dd170c0fadd06d48754bc0109440bd30d008f190189f"
+  },
+  "steps": [
+    {
+      "command": "lean --trust=0 --version",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveSumEight.olean CollatzResearch/FiveSumEight.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveProduct.olean CollatzResearch/FiveProduct.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveShortcut.olean CollatzResearch/FiveShortcut.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/OddCycleBridge.olean CollatzResearch/OddCycleBridge.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/SixSevenOddCycle.olean CollatzResearch/SixSevenOddCycle.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 CycleAudit.lean",
+      "exit_code": 0
+    }
+  ],
+  "scope": "Exact five, six and seven odd-state simple shortcut-cycle exclusions; no universal convergence claim.",
+  "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
+  "axioms": {
+    "FiveProductPreflight.no_positive_composition_sum_eight": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.product_identity": [
+      "propext"
+    ],
+    "FiveProductConstruction.affine_closing": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.product_power_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.exponent_sum_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.no_closed_chain_ge_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.positive_odd_closed_chain_contains_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.no_five_odds_ordered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveProductConstruction.no_shortcut_cycle_five_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FiveOddCycleBridge.odd_term_ge_seven": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SixSevenOddCycle.cycle_power_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixSevenOddCycle.six_exact_arithmetic": [],
+    "SixSevenOddCycle.seven_exact_arithmetic": [],
+    "SixSevenOddCycle.no_positive_cycle_exactly_six_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixSevenOddCycle.no_positive_cycle_exactly_seven_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixSevenOddCycle.no_cycle_exactly_six_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SixSevenOddCycle.no_cycle_exactly_seven_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "audited_declarations": 17,
+  "trivial_cycle_boundary_checked": true,
+  "source_files_unchanged": true
+}

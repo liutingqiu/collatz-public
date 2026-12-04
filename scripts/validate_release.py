@@ -83,6 +83,8 @@ def main() -> int:
         if 'sorryAx' in audit:
             raise RuntimeError('The audited theorem dependencies include sorryAx.')
         report['native_reduction_in_audited_dependencies'] = 'Lean.ofReduceBool' in audit
+        run([sys.executable, 'scripts/check_cycle_results.py', '--lean-bin', str(tool_bin)],
+            'python3 scripts/check_cycle_results.py --lean-bin <toolchain>', ROOT, 'cycle-check.log')
         report['python_version'] = '.'.join(map(str, sys.version_info[:3]))
         run([sys.executable, 'scripts/test_lab.py'], 'python3 scripts/test_lab.py', ROOT, 'python-tests.log')
         run([sys.executable, 'scripts/test_publication.py'], 'python3 scripts/test_publication.py', ROOT, 'publication-tests.log')

@@ -6,6 +6,6 @@ test_slope_below_one_alone_is_insufficient (__main__.LabTests.test_slope_below_o
 test_strict_descent_excludes_equality (__main__.LabTests.test_strict_descent_excludes_equality) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 0.030s
+Ran 6 tests in 0.032s
 
 OK

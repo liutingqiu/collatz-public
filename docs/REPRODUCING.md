@@ -18,6 +18,16 @@ python3 scripts/validate_release.py --depth 24
 4. 在 `.artifacts/` 重新生成指定深度的证书，并运行不导入生成器的独立核验器。
 5. 保存经过路径脱敏的执行日志、退出码、源码指纹和计算摘要到 `evidence/`。
 
+完整流程还调用 `scripts/check_cycle_results.py`：在全新的临时目录中只从源码重建五、六、七奇状态结果的七个项目依赖模块，每次 Lean 调用都使用 `--trust=0`，并用 `formal/CycleAudit.lean` 检查完整的 17 条指定声明、公理及平凡周期边界例。项目模块只从该新目录导入，不继承其他检出的项目构建缓存；固定 Lean 自带标准库仍属于工具链信任范围。
+
+只复核这一依赖链时，可在根目录运行：
+
+```sh
+python3 scripts/check_cycle_results.py
+```
+
+同样可用 `--lean-bin` 指定固定工具链。运行成功后查看 `evidence/cycle-validation.json`、`cycle-rebuild.log` 和 `cycle-axioms.log`；失败报告不能作为通过证据。
+
 生成的完整证书和 Lake 构建树不提交到 Git。读者可以用相同代码重新生成，并核对摘要中的数量和密度。精确余数类的有限深度覆盖依然不是 Collatz 猜想的证明。
 
 Lean 增量构建的成功与干净构建应分别记录。首次发布的证据必须来自没有继承旧 `.lake/` 的新目录。之后的日常更新按改动范围复核；需要重新做干净构建时，可在保留源码的全新检出目录执行同一命令。

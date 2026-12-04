@@ -9,12 +9,17 @@
 | `Syracuse.lean`、`ValuationCover.lean` | 规范形、映射桥接、带明确假设的下降归约 | 归约中保留的全称下降条件已被解除 |
 | `Cycle.lean`、`CycleThree.lean`、`CycleFour.lean` | 指定奇数状态数的小周期算术和周期排除；正性及两两不同等条件须保留 | 排除任意奇数状态数的非平凡周期 |
 | `CycleFive.lean` | 文件中明确给出的参数盒及若干无界子区域的五项方程结论 | 该模块单独分类所有五项参数或排除所有五奇数状态周期 |
+| `FiveSumEight.lean`、`FiveProduct.lean`、`FiveShortcut.lean` | 任意总长度、恰五奇位置的正简单 shortcut 周期排除；真实闭链推导指数和后接入有限全称引理 | 任意奇位置数的周期排除或全体收敛 |
+| `OddCycleBridge.lean`、`SixSevenOddCycle.lean` | 真实简单周期的奇状态下界；恰六或七奇状态的简单 shortcut 周期排除 | 排除含重复状态的任意周期表示，或任意奇状态数的周期 |
 | `CycleApprox.lean` | 周期方程的分母消去、求和和不等式工具 | 一般周期不可能存在 |
 | `ShiftTwo.lean`、`ShiftTwoClosed.lean` | 明确列出的同余类或参数条件下的下降 | 覆盖所有剩余输入 |
 | `FiniteRange.lean`、`Mersenne.lean` | 文件内明确有限范围的到达 1 结论 | 有限范围以外的全称命题 |
 | `MeasureObstructions.lean` | 对若干单调性候选的具体反例 | 否定 Collatz 猜想 |
 | Python 整类证书 | 在固定深度用精确整数运算认证若干无限余数类，并独立检查划分 | 已接入 Lean 的完整证书证明，或全部正整数的覆盖 |
+| `docs/LOCAL_INTEGER_LIMITS.md` | 已审书面推导：带前提的局部高度界、受限整数压缩和有理松弛的非整数限制 | 本页结论已获 Lean 核验，或已解决普遍穿越及全称整数压缩 |
 
 部分有限计算使用 `native_decide`，公理报告可能包含 `Lean.ofReduceBool`。这些结论需要把相应的编译计算机制纳入信任范围，不能统一表述为仅依赖基本逻辑公理。`decide` 与 `native_decide` 的信任说明分别以实际公理输出为准。
+
+新增五、六、七奇状态顶层排除定理的实际公理仅为 `propext`、`Classical.choice`、`Quot.sound`；专用审计见 `evidence/cycle-validation.json`。旧模块中出现原生计算公理，不意味着这些新增顶层定理依赖它。
 
 仍需解决的核心包括：对所有正整数的无条件最终下降、排除任意非平凡周期，以及排除不循环的非收敛轨道。局部定理、条件等价、有限核验和代码通过构建都不能替代这些缺口。

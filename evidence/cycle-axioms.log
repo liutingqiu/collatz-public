@@ -1,0 +1,25 @@
+FiveProductConstruction.no_shortcut_cycle_five_odds {L : Nat} (c : CollatzResearch.ShortcutCycle L)
+  (hpos : ∀ (i : Fin L), 0 < c.x i) (hfive : (FiveProductConstruction.oddPositions c).length = 5) : False
+SixSevenOddCycle.no_cycle_exactly_six_odds {L : Nat} (c : CollatzResearch.ShortcutCycle L)
+  (hcount : SixSevenOddCycle.oddStateCount c = 6) : False
+SixSevenOddCycle.no_cycle_exactly_seven_odds {L : Nat} (c : CollatzResearch.ShortcutCycle L)
+  (hcount : SixSevenOddCycle.oddStateCount c = 7) : False
+'FiveProductPreflight.no_positive_composition_sum_eight' depends on axioms: [propext, Quot.sound]
+'FiveProductConstruction.product_identity' depends on axioms: [propext]
+'FiveProductConstruction.affine_closing' depends on axioms: [propext, Quot.sound]
+'FiveProductConstruction.product_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.exponent_sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.no_closed_chain_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.positive_odd_closed_chain_contains_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiveProductConstruction.no_five_odds_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveOddCycleBridge.odd_term_ge_seven' depends on axioms: [propext, Quot.sound]
+'SixSevenOddCycle.cycle_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSevenOddCycle.six_exact_arithmetic' does not depend on any axioms
+'SixSevenOddCycle.seven_exact_arithmetic' does not depend on any axioms
+'SixSevenOddCycle.no_positive_cycle_exactly_six_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSevenOddCycle.no_positive_cycle_exactly_seven_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSevenOddCycle.no_cycle_exactly_six_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSevenOddCycle.no_cycle_exactly_seven_odds' depends on axioms: [propext, Classical.choice, Quot.sound]

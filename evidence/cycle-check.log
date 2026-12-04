@@ -1,0 +1,9 @@
+lean --trust=0 --version: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/FiveSumEight.olean CollatzResearch/FiveSumEight.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/FiveProduct.olean CollatzResearch/FiveProduct.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/FiveShortcut.olean CollatzResearch/FiveShortcut.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/OddCycleBridge.olean CollatzResearch/OddCycleBridge.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/SixSevenOddCycle.olean CollatzResearch/SixSevenOddCycle.lean: exit 0
+lean --trust=0 CycleAudit.lean: exit 0
