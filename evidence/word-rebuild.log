@@ -1,0 +1,39 @@
+$ lean --trust=0 --version
+Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/Syracuse.olean CollatzResearch/Syracuse.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/CycleWordForward.olean CollatzResearch/CycleWordForward.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/CycleWordReverse.olean CollatzResearch/CycleWordReverse.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/CycleWordInterface.olean CollatzResearch/CycleWordInterface.lean
+
+
+$ lean --trust=0 -o <build>/CollatzResearch/RawShortcutBridge.olean CollatzResearch/RawShortcutBridge.lean
+'RawShortcutBridge.pointwise_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.universal_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.odd_step_clock' depends on axioms: [propext, Quot.sound]
+'RawShortcutBridge.even_step_clock' does not depend on any axioms
+
+
+$ lean --trust=0 WordAudit.lean
+'CollatzWordBridge.closed_word_implies_divisibility' depends on axioms: [propext, Quot.sound]
+'CollatzWordBridge.all_two_word_divisibility' depends on axioms: [propext, Quot.sound]
+'CollatzWordReverse.reverse_closed_word_from_dvd' depends on axioms: [propext, Quot.sound]
+'CollatzWordReverse.reverse_closed_word_exact' depends on axioms: [propext, Quot.sound]
+'CollatzInterface.odd_boundary_pairwise' depends on axioms: [propext]
+'RawShortcutBridge.pointwise_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.universal_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.odd_step_clock' depends on axioms: [propext, Quot.sound]
+'RawShortcutBridge.even_step_clock' does not depend on any axioms

@@ -1,19 +1,27 @@
-✔ [2/22] Built CollatzResearch.Basic
-✔ [3/22] Built CollatzResearch.FiniteRange
-✔ [4/22] Built CollatzResearch.MeasureObstructions
-ℹ [5/22] Built CollatzResearch.FiveSumEight
+✔ [2/26] Built CollatzResearch.Basic
+✔ [3/26] Built CollatzResearch.FiniteRange
+✔ [4/26] Built CollatzResearch.MeasureObstructions
+✔ [5/26] Built CollatzResearch.Obstruction
+✔ [6/26] Built CollatzResearch.CycleApprox
+ℹ [7/26] Built CollatzResearch.FiveSumEight
 info: ././././CollatzResearch/FiveSumEight.lean:50:0: 'FiveProductPreflight.no_positive_composition_sum_eight' depends on axioms: [propext, Quot.sound]
-✔ [6/22] Built CollatzResearch.Obstruction
-✔ [7/22] Built CollatzResearch.CycleApprox
-✔ [8/22] Built CollatzResearch.Syracuse
-✔ [9/22] Built CollatzResearch.Mersenne
-✔ [10/22] Built CollatzResearch.ValuationCover
-✔ [11/22] Built CollatzResearch.ShiftTwo
-✔ [12/22] Built CollatzResearch.Cycle
-✔ [13/22] Built CollatzResearch.OddCycleBridge
-✔ [14/22] Built CollatzResearch.ShiftTwoClosed
-✔ [15/22] Built CollatzResearch.SixSevenOddCycle
-ℹ [16/22] Built CollatzResearch.FiveProduct
+✔ [8/26] Built CollatzResearch.Syracuse
+ℹ [9/26] Built CollatzResearch.RawShortcutBridge
+info: ././././CollatzResearch/RawShortcutBridge.lean:34:0: 'RawShortcutBridge.pointwise_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:35:0: 'RawShortcutBridge.universal_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:36:0: 'RawShortcutBridge.odd_step_clock' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:37:0: 'RawShortcutBridge.even_step_clock' does not depend on any axioms
+✔ [10/26] Built CollatzResearch.Mersenne
+✔ [11/26] Built CollatzResearch.ValuationCover
+✔ [12/26] Built CollatzResearch.ShiftTwo
+✔ [13/26] Built CollatzResearch.Cycle
+✔ [14/26] Built CollatzResearch.CycleWordForward
+✔ [15/26] Built CollatzResearch.CycleWordInterface
+✔ [16/26] Built CollatzResearch.OddCycleBridge
+✔ [17/26] Built CollatzResearch.CycleWordReverse
+✔ [18/26] Built CollatzResearch.SixSevenOddCycle
+✔ [19/26] Built CollatzResearch.ShiftTwoClosed
+ℹ [20/26] Built CollatzResearch.FiveProduct
 info: ././././CollatzResearch/FiveProduct.lean:145:0: 'FiveProductConstruction.product_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././CollatzResearch/FiveProduct.lean:146:0: 'FiveProductConstruction.exponent_sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././CollatzResearch/FiveProduct.lean:147:0: 'FiveProductConstruction.affine_closing' depends on axioms: [propext, Quot.sound]
@@ -21,13 +29,13 @@ info: ././././CollatzResearch/FiveProduct.lean:148:0: 'FiveProductConstruction.n
 info: ././././CollatzResearch/FiveProduct.lean:149:0: 'FiveProductConstruction.positive_odd_closed_chain_contains_one' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-✔ [17/22] Built CollatzResearch.CycleThree
-ℹ [18/22] Built CollatzResearch.FiveShortcut
+ℹ [21/26] Built CollatzResearch.FiveShortcut
 info: ././././CollatzResearch/FiveShortcut.lean:173:0: 'FiveProductConstruction.shortcut_run_interval' depends on axioms: [propext, Quot.sound]
 info: ././././CollatzResearch/FiveShortcut.lean:174:0: 'FiveProductConstruction.no_one_at_length_gt_two' depends on axioms: [propext, Quot.sound]
 info: ././././CollatzResearch/FiveShortcut.lean:175:0: 'FiveProductConstruction.no_five_odds_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././././CollatzResearch/FiveShortcut.lean:176:0: 'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [19/22] Built CollatzResearch.CycleFour
-✔ [20/22] Built CollatzResearch.CycleFive
-✔ [21/22] Built CollatzResearch
+✔ [22/26] Built CollatzResearch.CycleThree
+✔ [23/26] Built CollatzResearch.CycleFour
+✔ [24/26] Built CollatzResearch.CycleFive
+✔ [25/26] Built CollatzResearch
 Build completed successfully.

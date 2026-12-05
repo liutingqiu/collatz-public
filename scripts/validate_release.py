@@ -85,6 +85,12 @@ def main() -> int:
         report['native_reduction_in_audited_dependencies'] = 'Lean.ofReduceBool' in audit
         run([sys.executable, 'scripts/check_cycle_results.py', '--lean-bin', str(tool_bin)],
             'python3 scripts/check_cycle_results.py --lean-bin <toolchain>', ROOT, 'cycle-check.log')
+        run([sys.executable, 'scripts/check_word_results.py'],
+            'python3 scripts/check_word_results.py', ROOT, 'word-check.log')
+        run([sys.executable, 'scripts/check_word_replay.py'],
+            'python3 scripts/check_word_replay.py', ROOT, 'word-replay.log')
+        run([sys.executable, 'scripts/check_cycle_word_screen.py'],
+            'python3 scripts/check_cycle_word_screen.py', ROOT, 'cycle-word-screen.log')
         report['python_version'] = '.'.join(map(str, sys.version_info[:3]))
         run([sys.executable, 'scripts/test_lab.py'], 'python3 scripts/test_lab.py', ROOT, 'python-tests.log')
         run([sys.executable, 'scripts/test_publication.py'], 'python3 scripts/test_publication.py', ROOT, 'publication-tests.log')

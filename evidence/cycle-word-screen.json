@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "k": 3,
+      "S": 5,
+      "D": 5,
+      "composition_count": 6,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 6
+      }
+    },
+    {
+      "k": 5,
+      "S": 8,
+      "D": 13,
+      "composition_count": 35,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 35
+      }
+    },
+    {
+      "k": 6,
+      "S": 10,
+      "D": 295,
+      "composition_count": 126,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "5": 36,
+        "1": 84,
+        "59": 6
+      }
+    },
+    {
+      "k": 7,
+      "S": 12,
+      "D": 1909,
+      "composition_count": 462,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 448,
+        "23": 14
+      }
+    },
+    {
+      "k": 8,
+      "S": 13,
+      "D": 1631,
+      "composition_count": 792,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 672,
+        "7": 120
+      }
+    },
+    {
+      "k": 9,
+      "S": 15,
+      "D": 13085,
+      "composition_count": 3003,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 2493,
+        "5": 504,
+        "2617": 6
+      }
+    },
+    {
+      "k": 10,
+      "S": 16,
+      "D": 6487,
+      "composition_count": 5005,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 4560,
+        "13": 410,
+        "499": 35
+      }
+    },
+    {
+      "k": 10,
+      "S": 17,
+      "D": 72023,
+      "composition_count": 11440,
+      "single_orientation_hit_count": 0,
+      "all_rotation_hit_count": 0,
+      "gcd_D_gcdrot_distribution": {
+        "1": 9780,
+        "7": 1660
+      }
+    }
+  ],
+  "compositions": 20869,
+  "single_orientation_hits": 0,
+  "all_rotation_hits": 0,
+  "complete_collatz_proof": false,
+  "scope": "All positive compositions in the exact product window for k=1..10."
+}

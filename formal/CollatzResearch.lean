@@ -17,3 +17,7 @@ import CollatzResearch.FiveProduct
 import CollatzResearch.FiveShortcut
 import CollatzResearch.OddCycleBridge
 import CollatzResearch.SixSevenOddCycle
+import CollatzResearch.CycleWordForward
+import CollatzResearch.CycleWordReverse
+import CollatzResearch.CycleWordInterface
+import CollatzResearch.RawShortcutBridge

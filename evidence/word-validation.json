@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "clean_dependency_build": true,
+  "trust_level": 0,
+  "source_sha256": {
+    "formal/CollatzResearch/CycleWordForward.lean": "c7d12ca3d79e2625a0dd027ae3bd995bb5f5fb7b4dbaa626695e0114939dc38f",
+    "formal/CollatzResearch/CycleWordReverse.lean": "4993090070f95f85eb6bd953a7b08c57ad3720ab701d0d297fa41e92ae9145a1",
+    "formal/CollatzResearch/CycleWordInterface.lean": "e1fe2c75821f326a4abdfaa33b9950a31b421a28680f87a3d48cc7f4cdf22cb8",
+    "formal/CollatzResearch/RawShortcutBridge.lean": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a",
+    "formal/WordAudit.lean": "b2ab82005b7cb53c45fa6f58c483444837edd448b1471a58c90a718f17945ae0"
+  },
+  "steps": [
+    {
+      "command": "lean --trust=0 --version",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Syracuse.olean CollatzResearch/Syracuse.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/CycleWordForward.olean CollatzResearch/CycleWordForward.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/CycleWordReverse.olean CollatzResearch/CycleWordReverse.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/CycleWordInterface.olean CollatzResearch/CycleWordInterface.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/RawShortcutBridge.olean CollatzResearch/RawShortcutBridge.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 WordAudit.lean",
+      "exit_code": 0
+    }
+  ],
+  "scope": "Odd-word divisibility interfaces, least-period boundary, and raw/shortcut reachability bridge.",
+  "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
+  "axioms": {
+    "CollatzWordBridge.closed_word_implies_divisibility": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzWordBridge.all_two_word_divisibility": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzWordReverse.reverse_closed_word_from_dvd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzWordReverse.reverse_closed_word_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzInterface.odd_boundary_pairwise": [
+      "propext"
+    ],
+    "RawShortcutBridge.pointwise_reachability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RawShortcutBridge.universal_reachability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RawShortcutBridge.odd_step_clock": [
+      "Quot.sound",
+      "propext"
+    ],
+    "RawShortcutBridge.even_step_clock": []
+  },
+  "audited_declarations": 9,
+  "source_files_unchanged": true
+}

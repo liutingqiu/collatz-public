@@ -119,9 +119,29 @@
       "path": "formal/CollatzResearch/SixSevenOddCycle.lean",
       "sha256": "1c4f24548af94ec39eebc149859ac399ce0ee5523b7d6877134dd049d4d7aad1",
       "public_sha256": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordForward.lean",
+      "sha256": "c7d12ca3d79e2625a0dd027ae3bd995bb5f5fb7b4dbaa626695e0114939dc38f",
+      "public_sha256": "c7d12ca3d79e2625a0dd027ae3bd995bb5f5fb7b4dbaa626695e0114939dc38f"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordReverse.lean",
+      "sha256": "4993090070f95f85eb6bd953a7b08c57ad3720ab701d0d297fa41e92ae9145a1",
+      "public_sha256": "4993090070f95f85eb6bd953a7b08c57ad3720ab701d0d297fa41e92ae9145a1"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordInterface.lean",
+      "sha256": "e1fe2c75821f326a4abdfaa33b9950a31b421a28680f87a3d48cc7f4cdf22cb8",
+      "public_sha256": "e1fe2c75821f326a4abdfaa33b9950a31b421a28680f87a3d48cc7f4cdf22cb8"
+    },
+    {
+      "path": "formal/CollatzResearch/RawShortcutBridge.lean",
+      "sha256": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a",
+      "public_sha256": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a"
     }
   ],
-  "scope": "Selected mathematical sources with explicit namespace and helper-name changes for simultaneous imports. No private repository identifiers are included.",
+  "scope": "Selected mathematical sources with explicit namespace, import and helper-name changes for simultaneous imports. No private repository identifiers are included.",
   "packaging_changes": [
     {
       "path": "formal/CollatzResearch/MeasureObstructions.lean",
@@ -150,6 +170,22 @@
     {
       "path": "formal/CollatzResearch/SixSevenOddCycle.lean",
       "change": "Qualify the existing project import path; proof bodies and theorem statements are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordForward.lean",
+      "change": "Copy the reviewed odd-word forward interface into the public namespace; proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordReverse.lean",
+      "change": "Copy the reviewed odd-word reverse construction into the public namespace; proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleWordInterface.lean",
+      "change": "Copy the minimal-period boundary interface into the public namespace; proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/RawShortcutBridge.lean",
+      "change": "Copy the raw/shortcut reachability bridge wrapper into the public namespace; proof bodies are unchanged."
     }
   ]
 }

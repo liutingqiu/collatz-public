@@ -10,6 +10,6 @@ test_unapproved_commit_author_is_rejected (__main__.PublicationTests.test_unappr
 test_unconfigured_push_destination_is_rejected (__main__.PublicationTests.test_unconfigured_push_destination_is_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.714s
+Ran 10 tests in 0.863s
 
 OK

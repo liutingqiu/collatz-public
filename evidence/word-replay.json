@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "words_tested": 5460,
+  "reverse_hits": 6,
+  "rows": [
+    {
+      "word": [
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2
+      ],
+      "full_pairwise": true
+    },
+    {
+      "word": [
+        2,
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "full_pairwise": false
+    },
+    {
+      "word": [
+        2,
+        2,
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "full_pairwise": false
+    },
+    {
+      "word": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "full_pairwise": false
+    },
+    {
+      "word": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "full_pairwise": false
+    },
+    {
+      "word": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "x": 1,
+      "full_states": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "full_pairwise": false
+    }
+  ],
+  "complete_collatz_proof": false,
+  "scope": "Finite exact replay for exponents 1..4 and lengths 1..6."
+}

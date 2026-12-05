@@ -1,0 +1,9 @@
+'CollatzWordBridge.closed_word_implies_divisibility' depends on axioms: [propext, Quot.sound]
+'CollatzWordBridge.all_two_word_divisibility' depends on axioms: [propext, Quot.sound]
+'CollatzWordReverse.reverse_closed_word_from_dvd' depends on axioms: [propext, Quot.sound]
+'CollatzWordReverse.reverse_closed_word_exact' depends on axioms: [propext, Quot.sound]
+'CollatzInterface.odd_boundary_pairwise' depends on axioms: [propext]
+'RawShortcutBridge.pointwise_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.universal_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RawShortcutBridge.odd_step_clock' depends on axioms: [propext, Quot.sound]
+'RawShortcutBridge.even_step_clock' does not depend on any axioms
