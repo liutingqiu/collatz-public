@@ -11,6 +11,7 @@
 | `CycleFive.lean` | 文件中明确给出的参数盒及若干无界子区域的五项方程结论 | 该模块单独分类所有五项参数或排除所有五奇数状态周期 |
 | `FiveSumEight.lean`、`FiveProduct.lean`、`FiveShortcut.lean` | 任意总长度、恰五奇位置的正简单 shortcut 周期排除；真实闭链推导指数和后接入有限全称引理 | 任意奇位置数的周期排除或全体收敛 |
 | `OddCycleBridge.lean`、`SixSevenOddCycle.lean` | 真实简单周期的奇状态下界；恰六或七奇状态的简单 shortcut 周期排除 | 排除含重复状态的任意周期表示，或任意奇状态数的周期 |
+| `DistinctProduct.lean`、`CycleMod3Adapter.lean`、`CycleMod3RunIntervals.lean` | 实际周期的模 3 非零性质、排序乘积等式、非三倍数包络；`k=6..9` 和 `k≥45, 8k≤5L` 的 Lean 排除接口 | 排除所有周期；新增固定计数和两个更强锥仍属纸面推导与精确整数证据 |
 | `CycleWordForward.lean`、`CycleWordReverse.lean`、`CycleWordInterface.lean` | odd-only 周期字的正向整除关系、从整除条件反向构造正奇闭字，以及闭字连接到完整两两不同 shortcut 周期所需的接口；固定点重复字明确保留为边界例 | 任意长度非平凡周期排除、最小周期自动成立，或从整除条件直接推出完整 shortcut 周期 |
 | `RawShortcutBridge.lean` | 原始 Collatz 映射与 shortcut 映射在正整数到达 1 命题上的等价，以及奇偶步的一步/两步时钟关系 | 全体到达 1、全称最终下降或 Collatz 猜想 |
 | `CycleApprox.lean` | 周期方程的分母消去、求和和不等式工具 | 一般周期不可能存在 |
@@ -25,5 +26,9 @@
 新增五、六、七奇状态顶层排除定理的实际公理仅为 `propext`、`Classical.choice`、`Quot.sound`；专用审计见 `evidence/cycle-validation.json`。旧模块中出现原生计算公理，不意味着这些新增顶层定理依赖它。
 
 周期字与映射桥接的九条新增审计声明没有 `sorryAx` 或 `Lean.ofReduceBool`；完整实际公理集合见 `evidence/word-validation.json`。其中整除编码是闭字存在性的接口，不是非平凡周期排除。
+
+模 3 适配器的公开复现审计涵盖三个新增数学模块的全部 64 条公开定理，完整
+公理见 `evidence/cycle-mod3-validation.json`，均为三个标准公理的子集。
+`docs/MOD3_PRODUCTS.md` 分别说明已形式化的接口、纸面证明与有限整数核验。
 
 仍需解决的核心包括：对所有正整数的无条件最终下降、排除任意非平凡周期，以及排除不循环的非收敛轨道。局部定理、条件等价、有限核验和代码通过构建都不能替代这些缺口。

@@ -139,6 +139,26 @@
       "path": "formal/CollatzResearch/RawShortcutBridge.lean",
       "sha256": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a",
       "public_sha256": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a"
+    },
+    {
+      "path": "formal/CollatzResearch/DistinctProduct.lean",
+      "sha256": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164",
+      "public_sha256": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleMod3Adapter.lean",
+      "sha256": "2a433d2719d823af1bf3836b374f51f5d0d54f9f4ab91fcac5c26cd256dcbf98",
+      "public_sha256": "45915904abd9f7b9661ea522e543b7c589a66fb7aa75c16f0003acc6cf3ec1c5"
+    },
+    {
+      "path": "formal/CollatzResearch/CycleMod3RunIntervals.lean",
+      "sha256": "1cb0643e60841dca79062576fe8e9781f2e43652cc13b0e58473f0721ced5e77",
+      "public_sha256": "11a05b2fc872e72e6b8e31c069b61cc1d3c93a97b094d2cbcbd92b50a38b1191"
+    },
+    {
+      "path": "formal/CycleMod3Audit.lean",
+      "sha256": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0",
+      "public_sha256": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0"
     }
   ],
   "scope": "Selected mathematical sources with explicit namespace, import and helper-name changes for simultaneous imports. No private repository identifiers are included.",
@@ -186,6 +206,22 @@
     {
       "path": "formal/CollatzResearch/RawShortcutBridge.lean",
       "change": "Copy the raw/shortcut reachability bridge wrapper into the public namespace; proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/DistinctProduct.lean",
+      "change": "Add the reviewed sorted-product arithmetic interface under the public project namespace."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleMod3Adapter.lean",
+      "change": "Add the reviewed actual-cycle mod-3, sorting and product adapter; qualify project imports and the existing cycle iteration helper."
+    },
+    {
+      "path": "formal/CollatzResearch/CycleMod3RunIntervals.lean",
+      "change": "Add the reviewed independent run-interval product derivation for actual cycles; qualify the public adapter import."
+    },
+    {
+      "path": "formal/CycleMod3Audit.lean",
+      "change": "Add exact public-cycle interface examples and axioms for the mod-3 adapter."
     }
   ]
 }

@@ -28,6 +28,14 @@ python3 scripts/check_cycle_results.py
 
 同样可用 `--lean-bin` 指定固定工具链。运行成功后查看 `evidence/cycle-validation.json`、`cycle-rebuild.log` 和 `cycle-axioms.log`；失败报告不能作为通过证据。
 
+模 3 周期适配器另由 `scripts/check_mod3_results.py` 在新目录以 `--trust=0`
+重建八个依赖模块，并审计三个新增数学模块的全部 64 条公开定理。
+`scripts/verify_mod3_certificate.py` 独立重算其固定整数证书，检查 32 个参数点、
+64 个包络和 22 个归纳基例。完整验证流程会调用两者；结果见
+`evidence/cycle-mod3-validation.json`、`cycle-mod3-rebuild.log`、
+`cycle-mod3-axioms.log` 和 `cycle-mod3-arithmetic.log`。全参数数学论证见
+`docs/MOD3_PRODUCTS.md`，不能用这些固定计算替代它。
+
 生成的完整证书和 Lake 构建树不提交到 Git。读者可以用相同代码重新生成，并核对摘要中的数量和密度。精确余数类的有限深度覆盖依然不是 Collatz 猜想的证明。
 
 Lean 增量构建的成功与干净构建应分别记录。首次发布的证据必须来自没有继承旧 `.lake/` 的新目录。之后的日常更新按改动范围复核；需要重新做干净构建时，可在保留源码的全新检出目录执行同一命令。

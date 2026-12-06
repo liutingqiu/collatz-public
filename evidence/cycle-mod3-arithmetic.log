@@ -1,0 +1,13 @@
+{
+  "parameter_points": 32,
+  "rational_envelopes": 64,
+  "cone_bases": 22,
+  "rank_controls": 256,
+  "new_numerical_exclusions_Lean_checked": false,
+  "Collatz_proved": false,
+  "status": "passed",
+  "negative_controls_rejected": 9,
+  "certificate_sha256": "9c9bc57fb00082a081678fe0f7d113e8d91f4bfea72b92157b61e25100e9bb99",
+  "verifier_sha256": "f05aa15d10c55570cbf718a70d51ef4b566bd3381302e8e61124be33ef76ef7b",
+  "all_parameter_proofs": "docs/MOD3_PRODUCTS.md; not proved by these finite checks"
+}

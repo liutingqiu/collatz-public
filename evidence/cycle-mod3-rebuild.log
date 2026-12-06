@@ -1,0 +1,102 @@
+$ lean --trust=0 --version
+Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)
+
+$ lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean
+
+$ lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean
+
+$ lean --trust=0 -o <build>/CollatzResearch/FiveSumEight.olean CollatzResearch/FiveSumEight.lean
+'FiveProductPreflight.no_positive_composition_sum_eight' depends on axioms: [propext, Quot.sound]
+
+$ lean --trust=0 -o <build>/CollatzResearch/FiveProduct.olean CollatzResearch/FiveProduct.lean
+'FiveProductConstruction.product_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.exponent_sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.affine_closing' depends on axioms: [propext, Quot.sound]
+'FiveProductConstruction.no_closed_chain_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.positive_odd_closed_chain_contains_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+$ lean --trust=0 -o <build>/CollatzResearch/FiveShortcut.olean CollatzResearch/FiveShortcut.lean
+'FiveProductConstruction.shortcut_run_interval' depends on axioms: [propext, Quot.sound]
+'FiveProductConstruction.no_one_at_length_gt_two' depends on axioms: [propext, Quot.sound]
+'FiveProductConstruction.no_five_odds_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lean --trust=0 -o <build>/CollatzResearch/DistinctProduct.olean CollatzResearch/DistinctProduct.lean
+'DistinctOddProduct.sorted_product_bound' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.interface_power_bound' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.no_sorted_product_in_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.no_sorted_product_six_to_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.envelope_saturated' depends on axioms: [propext, Quot.sound]
+
+$ lean --trust=0 -o <build>/CollatzResearch/CycleMod3Adapter.olean CollatzResearch/CycleMod3Adapter.lean
+
+$ lean --trust=0 -o <build>/CollatzResearch/CycleMod3RunIntervals.olean CollatzResearch/CycleMod3RunIntervals.lean
+
+$ lean --trust=0 CycleMod3Audit.lean
+'DistinctOddProduct.prod_pos' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.prod_mul' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.prod_mono' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.prod_scale' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.rank_of_gaps' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.factor_bound' depends on axioms: [propext]
+'DistinctOddProduct.sorted_product_bound' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.interface_power_bound' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.prod_add' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.block_factor' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.five_block_bound' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.lengthBound_add_five' depends on axioms: [propext, Quot.sound]
+'DistinctOddProduct.cone_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.no_sorted_product_in_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.no_sorted_product_six_to_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinctOddProduct.envelope_saturated' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.odd_state_ge_seven' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.odd_step_non_three' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.step_preserves_non_three' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.iter_preserves_non_three' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.cycle_non_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.odd_sources_after_first_non_three' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.lprod_append' depends on axioms: [propext]
+'CycleMod3Adapter.lprod_map' depends on axioms: [propext]
+'CycleMod3Adapter.lprod_perm' depends on axioms: [propext]
+'CycleMod3Adapter.valueAt_succ' depends on axioms: [propext]
+'CycleMod3Adapter.oddValuesUpTo_succ' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.parity_interval_product' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.actual_orbit_product' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.orbit_odd_mem' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.orbit_odd_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.sorted_perm' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.sorted_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.nth_eq' depends on axioms: [propext]
+'CycleMod3Adapter.nth_mem' depends on axioms: [propext]
+'CycleMod3Adapter.sorted_length' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.sorted_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.sorted_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.sorted_non_three_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.prod_head' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.lprod_to_prod' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.actual_sorted_product' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.actual_sorted_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.actual_non_three_power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.no_actual_cycle_in_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.no_actual_cycle_six_to_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.nth_strict' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.nth_mono' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.odd_positions_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.odd_positions_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.cut_is_odd_position' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.runCut_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.interval_no_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.actual_run_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.runCut_close' depends on axioms: [propext]
+'CycleMod3Adapter.actual_run_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.prod_congr' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.prod_pow_sum' depends on axioms: [propext]
+'CycleMod3Adapter.prod_shift_close' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.product_of_run_equations' depends on axioms: [propext, Quot.sound]
+'CycleMod3Adapter.actual_run_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CycleMod3Adapter.actual_sorted_product_from_runs' depends on axioms: [propext, Classical.choice, Quot.sound]

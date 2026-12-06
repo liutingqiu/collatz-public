@@ -1,0 +1,336 @@
+{
+  "status": "passed",
+  "trust_level": 0,
+  "fresh_project_dependency_build": true,
+  "project_modules_rebuilt": 8,
+  "steps": [
+    {
+      "command": "lean --trust=0 --version",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveSumEight.olean CollatzResearch/FiveSumEight.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveProduct.olean CollatzResearch/FiveProduct.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/FiveShortcut.olean CollatzResearch/FiveShortcut.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/DistinctProduct.olean CollatzResearch/DistinctProduct.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/CycleMod3Adapter.olean CollatzResearch/CycleMod3Adapter.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/CycleMod3RunIntervals.olean CollatzResearch/CycleMod3RunIntervals.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 CycleMod3Audit.lean",
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": {
+    "formal/CollatzResearch/Basic.lean": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
+    "formal/CollatzResearch/Cycle.lean": "6c5b17ca71cb1a874a9b4bbdf495e68ef3fb428912191cef2237bde34619a6ff",
+    "formal/CollatzResearch/FiveSumEight.lean": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8",
+    "formal/CollatzResearch/FiveProduct.lean": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e",
+    "formal/CollatzResearch/FiveShortcut.lean": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111",
+    "formal/CollatzResearch/DistinctProduct.lean": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164",
+    "formal/CollatzResearch/CycleMod3Adapter.lean": "45915904abd9f7b9661ea522e543b7c589a66fb7aa75c16f0003acc6cf3ec1c5",
+    "formal/CollatzResearch/CycleMod3RunIntervals.lean": "11a05b2fc872e72e6b8e31c069b61cc1d3c93a97b094d2cbcbd92b50a38b1191",
+    "formal/CycleMod3Audit.lean": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0"
+  },
+  "expected_axioms_sha256": "3749fdfe352726ba3bd28e50ac4b89e4cf71744ebffcb6334235444b3dba8594",
+  "scope": "Actual simple shortcut-cycle mod-3/product/rank interfaces and the stated older exclusion regions; no full Collatz proof.",
+  "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
+  "audited_declarations": 64,
+  "source_files_unchanged": true,
+  "axioms": {
+    "DistinctOddProduct.prod_pos": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.prod_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.prod_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.prod_scale": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.rank_of_gaps": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.factor_bound": [
+      "propext"
+    ],
+    "DistinctOddProduct.sorted_product_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.interface_power_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.prod_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.block_factor": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.five_block_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.lengthBound_add_five": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.cone_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.cone_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.no_sorted_product_in_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.strict_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.no_sorted_product_six_to_nine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DistinctOddProduct.envelope_saturated": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.odd_state_ge_seven": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.odd_step_non_three": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.step_preserves_non_three": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.iter_preserves_non_three": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.cycle_non_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.odd_sources_after_first_non_three": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.lprod_append": [
+      "propext"
+    ],
+    "CycleMod3Adapter.lprod_map": [
+      "propext"
+    ],
+    "CycleMod3Adapter.lprod_perm": [
+      "propext"
+    ],
+    "CycleMod3Adapter.valueAt_succ": [
+      "propext"
+    ],
+    "CycleMod3Adapter.oddValuesUpTo_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.parity_interval_product": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_orbit_product": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.orbit_odd_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.orbit_odd_nodup": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_perm": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.nth_eq": [
+      "propext"
+    ],
+    "CycleMod3Adapter.nth_mem": [
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_terms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.sorted_non_three_rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.prod_head": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.lprod_to_prod": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_sorted_product": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_sorted_power_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_non_three_power_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.no_actual_cycle_in_cone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.no_actual_cycle_six_to_nine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.nth_strict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.nth_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.odd_positions_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.odd_positions_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.cut_is_odd_position": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.runCut_increases": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.interval_no_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_run_equation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.runCut_close": [
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_run_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.prod_congr": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.prod_pow_sum": [
+      "propext"
+    ],
+    "CycleMod3Adapter.prod_shift_close": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.product_of_run_equations": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_run_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleMod3Adapter.actual_sorted_product_from_runs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

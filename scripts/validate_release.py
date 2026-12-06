@@ -85,6 +85,10 @@ def main() -> int:
         report['native_reduction_in_audited_dependencies'] = 'Lean.ofReduceBool' in audit
         run([sys.executable, 'scripts/check_cycle_results.py', '--lean-bin', str(tool_bin)],
             'python3 scripts/check_cycle_results.py --lean-bin <toolchain>', ROOT, 'cycle-check.log')
+        run([sys.executable, 'scripts/check_mod3_results.py', '--lean-bin', str(tool_bin)],
+            'python3 scripts/check_mod3_results.py --lean-bin <toolchain>', ROOT, 'cycle-mod3-check.log')
+        run([sys.executable, 'scripts/verify_mod3_certificate.py'],
+            'python3 scripts/verify_mod3_certificate.py', ROOT, 'cycle-mod3-arithmetic.log')
         run([sys.executable, 'scripts/check_word_results.py'],
             'python3 scripts/check_word_results.py', ROOT, 'word-check.log')
         run([sys.executable, 'scripts/check_word_replay.py'],

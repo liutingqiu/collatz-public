@@ -21,3 +21,6 @@ import CollatzResearch.CycleWordForward
 import CollatzResearch.CycleWordReverse
 import CollatzResearch.CycleWordInterface
 import CollatzResearch.RawShortcutBridge
+import CollatzResearch.DistinctProduct
+import CollatzResearch.CycleMod3Adapter
+import CollatzResearch.CycleMod3RunIntervals

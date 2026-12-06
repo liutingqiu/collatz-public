@@ -22,6 +22,16 @@
       "log": "cycle-check.log"
     },
     {
+      "command": "python3 scripts/check_mod3_results.py --lean-bin <toolchain>",
+      "exit_code": 0,
+      "log": "cycle-mod3-check.log"
+    },
+    {
+      "command": "python3 scripts/verify_mod3_certificate.py",
+      "exit_code": 0,
+      "log": "cycle-mod3-arithmetic.log"
+    },
+    {
       "command": "python3 scripts/check_word_results.py",
       "exit_code": 0,
       "log": "word-check.log"
@@ -64,10 +74,13 @@
     "formal/CollatzResearch/CycleApprox.lean": "fe5a8e4bcd6e9e595405c978d18e3cfc42ef8c00183283295e7428ff38012a8c",
     "formal/CollatzResearch/CycleFive.lean": "fdfb3ae58c8476c8b51ecb6ee7b2d936127b03d4dc4f90dd24f9c7fc79327e80",
     "formal/CollatzResearch/CycleFour.lean": "8810844ff22948bdf575c0011c98f2fa497da961af1dc3cee1c3eb30c0441421",
+    "formal/CollatzResearch/CycleMod3Adapter.lean": "45915904abd9f7b9661ea522e543b7c589a66fb7aa75c16f0003acc6cf3ec1c5",
+    "formal/CollatzResearch/CycleMod3RunIntervals.lean": "11a05b2fc872e72e6b8e31c069b61cc1d3c93a97b094d2cbcbd92b50a38b1191",
     "formal/CollatzResearch/CycleThree.lean": "089c5cb5a0932c92dbfd10122f4fa3c3fc87c3aefa79909ef6d370b9480c2a0a",
     "formal/CollatzResearch/CycleWordForward.lean": "c7d12ca3d79e2625a0dd027ae3bd995bb5f5fb7b4dbaa626695e0114939dc38f",
     "formal/CollatzResearch/CycleWordInterface.lean": "e1fe2c75821f326a4abdfaa33b9950a31b421a28680f87a3d48cc7f4cdf22cb8",
     "formal/CollatzResearch/CycleWordReverse.lean": "4993090070f95f85eb6bd953a7b08c57ad3720ab701d0d297fa41e92ae9145a1",
+    "formal/CollatzResearch/DistinctProduct.lean": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164",
     "formal/CollatzResearch/FiniteRange.lean": "f14c6e069c43ee8d7919c21f3aa25a1fee45984ad6def3a820a4e6e348ca3069",
     "formal/CollatzResearch/FiveProduct.lean": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e",
     "formal/CollatzResearch/FiveShortcut.lean": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111",
@@ -82,8 +95,9 @@
     "formal/CollatzResearch/SixSevenOddCycle.lean": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4",
     "formal/CollatzResearch/Syracuse.lean": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c",
     "formal/CollatzResearch/ValuationCover.lean": "2ac79382ea6ee4fcd55f1ab9d53d13865305d70bf10802271ca294ae7e05cc71",
-    "formal/CollatzResearch.lean": "dc5c1619bd3e0b97c0073591a80df68868d2a8bf2a1415eec288e8eb2f6c4e7c",
+    "formal/CollatzResearch.lean": "cfc9b7168330a671c4b2502d579bf147a5860d713b905d8eb01cab8120261131",
     "formal/CycleAudit.lean": "f54d8cb37d087c83c578dd170c0fadd06d48754bc0109440bd30d008f190189f",
+    "formal/CycleMod3Audit.lean": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0",
     "formal/WordAudit.lean": "b2ab82005b7cb53c45fa6f58c483444837edd448b1471a58c90a718f17945ae0",
     "formal/lakefile.lean": "66c297531bc1ecffbf847727ea624af8dc5ab506eee6353b0e5dbb401f9bffdb"
   },
