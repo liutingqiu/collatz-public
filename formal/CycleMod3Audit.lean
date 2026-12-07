@@ -1,4 +1,5 @@
 import CollatzResearch.CycleMod3RunIntervals
+import CollatzResearch.Fixed1024
 
 open CollatzResearch FiveProductConstruction CycleMod3Adapter
 
@@ -35,7 +36,66 @@ example {L : Nat} (c : ShortcutCycle L) (hpos : ∀ i, 0 < c.x i) :
 example : (List.range 8).map nonThreeRank =
     [7, 11, 13, 17, 19, 23, 25, 29] := by decide
 
--- Audit every public theorem in the three added mathematical modules.
+-- Check the new conclusions using the literal odd-source count, independently
+-- of the helper used in their implementation.
+namespace CycleMod3TypeChecks
+open NonThreeExclusions
+
+def actualOddCount {L : Nat} (c : ShortcutCycle L) : Nat :=
+  ((List.range L).filter (fun j =>
+    (c.x ⟨j % L, Nat.mod_lt _ c.hL⟩) % 2 == 1)).length
+
+example {L : Nat} (c : ShortcutCycle L) :
+    actualOddCount c = (oddPositions c).length := rfl
+
+example {L : Nat} (positiveLength : 0 < L) (values : Fin L → Nat)
+    (successor : ∀ i : Fin L,
+      (if values i % 2 = 0 then values i / 2 else (3*values i+1)/2) =
+        values (cycNext positiveLength i))
+    (distinct : ∀ i j : Fin L, i ≠ j → values i ≠ values j) : ShortcutCycle L :=
+  ⟨positiveLength, values, successor, distinct⟩
+
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : 26 ≤ actualOddCount c) (hs : 8 * actualOddCount c ≤ 5 * L) : False :=
+  no_actual_cycle_coneA c h hk hs
+
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : 222 ≤ actualOddCount c) (hs : 27 * actualOddCount c ≤ 17 * L) : False :=
+  no_actual_cycle_coneB c h hk hs
+
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 13) : False := no_actual_cycle_thirteen c h hk
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 30) : False := no_actual_cycle_thirty c h hk
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 35) : False := no_actual_cycle_thirty_five c h hk
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 40) : False := no_actual_cycle_forty c h hk
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 1024) : False := no_actual_cycle_1024 c h hk
+
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L)
+    (hk : actualOddCount c = 13 ∨ actualOddCount c = 30 ∨
+      actualOddCount c = 35 ∨ actualOddCount c = 40 ∨ actualOddCount c = 1024) : False :=
+  no_actual_cycle_new_counts c h hk
+
+example {L : Nat} (c : ShortcutCycle L) (h : 2 < L) :
+    actualOddCount c ≠ 13 ∧ actualOddCount c ≠ 30 ∧
+    actualOddCount c ≠ 35 ∧ actualOddCount c ≠ 40 ∧ actualOddCount c ≠ 1024 ∧
+    (26 ≤ actualOddCount c → 5 * L < 8 * actualOddCount c) ∧
+    (222 ≤ actualOddCount c → 17 * L < 27 * actualOddCount c) :=
+  actual_cycle_new_constraints c h
+
+example (k L : Nat) : coneAExponent k ≤ L ↔ 8*k ≤ 5*L := by
+  unfold coneAExponent
+  omega
+example (k L : Nat) : coneBExponent k ≤ L ↔ 27*k ≤ 17*L := by
+  unfold coneBExponent
+  omega
+
+end CycleMod3TypeChecks
+
+-- Audit every public theorem in the five mod-3 mathematical modules.
 #print axioms DistinctOddProduct.prod_pos
 #print axioms DistinctOddProduct.prod_mul
 #print axioms DistinctOddProduct.prod_mono
@@ -100,3 +160,34 @@ example : (List.range 8).map nonThreeRank =
 #print axioms CycleMod3Adapter.product_of_run_equations
 #print axioms CycleMod3Adapter.actual_run_product
 #print axioms CycleMod3Adapter.actual_sorted_product_from_runs
+
+#print axioms NonThreeExclusions.rank_pos
+#print axioms NonThreeExclusions.den_pos
+#print axioms NonThreeExclusions.num_add
+#print axioms NonThreeExclusions.den_add
+#print axioms NonThreeExclusions.block_bound
+#print axioms NonThreeExclusions.block_strict
+#print axioms NonThreeExclusions.envelope_step
+#print axioms NonThreeExclusions.coneAExponent_step
+#print axioms NonThreeExclusions.coneBExponent_step
+#print axioms NonThreeExclusions.multiplierA
+#print axioms NonThreeExclusions.multiplierB
+#print axioms NonThreeExclusions.coneA_step
+#print axioms NonThreeExclusions.coneB_step
+#print axioms NonThreeExclusions.coneA_base
+#print axioms NonThreeExclusions.coneB_base
+#print axioms NonThreeExclusions.coneA_bound
+#print axioms NonThreeExclusions.coneB_bound
+#print axioms NonThreeExclusions.no_actual_cycle_coneA
+#print axioms NonThreeExclusions.no_actual_cycle_coneB
+#print axioms NonThreeExclusions.actual_strict_lower
+#print axioms NonThreeExclusions.no_actual_cycle_fixed
+#print axioms NonThreeExclusions.no_actual_cycle_thirteen
+#print axioms NonThreeExclusions.no_actual_cycle_thirty
+#print axioms NonThreeExclusions.no_actual_cycle_thirty_five
+#print axioms NonThreeExclusions.no_actual_cycle_forty
+#print axioms NonThreeExclusions.upper1024
+#print axioms NonThreeExclusions.lower1024
+#print axioms NonThreeExclusions.no_actual_cycle_1024
+#print axioms NonThreeExclusions.no_actual_cycle_new_counts
+#print axioms NonThreeExclusions.actual_cycle_new_constraints

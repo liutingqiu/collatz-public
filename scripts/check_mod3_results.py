@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MODULES = [
     'Basic', 'Cycle', 'FiveSumEight', 'FiveProduct', 'FiveShortcut',
     'DistinctProduct', 'CycleMod3Adapter', 'CycleMod3RunIntervals',
+    'NonThreeExclusions', 'Fixed1024',
 ]
 
 
@@ -32,7 +33,7 @@ def main() -> int:
     lean = Path(executable).resolve()
     expected_file = ROOT / 'evidence/cycle-mod3-expected-axioms.json'
     expected = {k: set(v) for k, v in json.loads(expected_file.read_text()).items()}
-    if len(expected) != 64 or any(v - {'propext', 'Quot.sound', 'Classical.choice'}
+    if len(expected) != 94 or any(v - {'propext', 'Quot.sound', 'Classical.choice'}
                                   for v in expected.values()):
         raise ValueError('Unexpected audit specification.')
     source_names = [f'CollatzResearch/{n}.lean' for n in MODULES] + ['CycleMod3Audit.lean']
@@ -43,7 +44,7 @@ def main() -> int:
         'project_modules_rebuilt': len(MODULES), 'steps': [],
         'source_sha256': {f'formal/{n}': v for n, v in before.items()},
         'expected_axioms_sha256': hashlib.sha256(expected_file.read_bytes()).hexdigest(),
-        'scope': 'Actual simple shortcut-cycle mod-3/product/rank interfaces and the stated older exclusion regions; no full Collatz proof.',
+        'scope': 'Actual simple shortcut-cycle mod-3/product/rank interfaces, fixed counts 13,30,35,40,1024 and the two stated unbounded cone exclusions; no full Collatz proof.',
     }
     evidence = ROOT / 'evidence'
     logs = []

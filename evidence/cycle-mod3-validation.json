@@ -2,7 +2,7 @@
   "status": "passed",
   "trust_level": 0,
   "fresh_project_dependency_build": true,
-  "project_modules_rebuilt": 8,
+  "project_modules_rebuilt": 10,
   "steps": [
     {
       "command": "lean --trust=0 --version",
@@ -41,6 +41,14 @@
       "exit_code": 0
     },
     {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/NonThreeExclusions.olean CollatzResearch/NonThreeExclusions.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Fixed1024.olean CollatzResearch/Fixed1024.lean",
+      "exit_code": 0
+    },
+    {
       "command": "lean --trust=0 CycleMod3Audit.lean",
       "exit_code": 0
     }
@@ -54,12 +62,14 @@
     "formal/CollatzResearch/DistinctProduct.lean": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164",
     "formal/CollatzResearch/CycleMod3Adapter.lean": "45915904abd9f7b9661ea522e543b7c589a66fb7aa75c16f0003acc6cf3ec1c5",
     "formal/CollatzResearch/CycleMod3RunIntervals.lean": "11a05b2fc872e72e6b8e31c069b61cc1d3c93a97b094d2cbcbd92b50a38b1191",
-    "formal/CycleMod3Audit.lean": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0"
+    "formal/CollatzResearch/NonThreeExclusions.lean": "4d1d193ffd9885415ea087cd79e19d793a37a149766003afcb022838e4daedc0",
+    "formal/CollatzResearch/Fixed1024.lean": "515733b5d4b8740b6086e521712ab265289f413677bbdc7767a8c0f9dc967ed8",
+    "formal/CycleMod3Audit.lean": "63fb8be306787d8b955c0fb26fbe9df90718264ad34318409899cb5170cfeea4"
   },
-  "expected_axioms_sha256": "3749fdfe352726ba3bd28e50ac4b89e4cf71744ebffcb6334235444b3dba8594",
-  "scope": "Actual simple shortcut-cycle mod-3/product/rank interfaces and the stated older exclusion regions; no full Collatz proof.",
+  "expected_axioms_sha256": "bad3f26357e90b27637284120a9c2148358193bd3cb078d22cefe8f928dd8898",
+  "scope": "Actual simple shortcut-cycle mod-3/product/rank interfaces, fixed counts 13,30,35,40,1024 and the two stated unbounded cone exclusions; no full Collatz proof.",
   "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
-  "audited_declarations": 64,
+  "audited_declarations": 94,
   "source_files_unchanged": true,
   "axioms": {
     "DistinctOddProduct.prod_pos": [
@@ -328,6 +338,131 @@
       "propext"
     ],
     "CycleMod3Adapter.actual_sorted_product_from_runs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.rank_pos": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.den_pos": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.num_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.den_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.block_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.block_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.envelope_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneAExponent_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneBExponent_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.multiplierA": [],
+    "NonThreeExclusions.multiplierB": [],
+    "NonThreeExclusions.coneA_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneB_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneA_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneB_base": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneA_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.coneB_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_coneA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_coneB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.actual_strict_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_fixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_thirteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_thirty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_thirty_five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_forty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.upper1024": [],
+    "NonThreeExclusions.lower1024": [],
+    "NonThreeExclusions.no_actual_cycle_1024": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.no_actual_cycle_new_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NonThreeExclusions.actual_cycle_new_constraints": [
       "Classical.choice",
       "Quot.sound",
       "propext"

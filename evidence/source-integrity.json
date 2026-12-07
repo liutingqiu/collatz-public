@@ -158,7 +158,27 @@
     {
       "path": "formal/CycleMod3Audit.lean",
       "sha256": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0",
-      "public_sha256": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0"
+      "public_sha256": "63fb8be306787d8b955c0fb26fbe9df90718264ad34318409899cb5170cfeea4"
+    },
+    {
+      "path": "formal/CollatzResearch/NonThreeExclusions.lean",
+      "sha256": "0cbd1041e82d91211ef6beaba5722f1aace4e47db6e6cf54f317bf47e5ab96cb",
+      "public_sha256": "4d1d193ffd9885415ea087cd79e19d793a37a149766003afcb022838e4daedc0"
+    },
+    {
+      "path": "formal/CollatzResearch/Fixed1024.lean",
+      "sha256": "6c74e468c87f03d26905beb1584aa99253c8934e8fb2cef760220fa631644913",
+      "public_sha256": "515733b5d4b8740b6086e521712ab265289f413677bbdc7767a8c0f9dc967ed8"
+    },
+    {
+      "path": "formal/CollatzResearch/ExactClock.lean",
+      "sha256": "1464344774225c90efa9c16d6269c3c12337b2eb110827c3d781c8984f834afb",
+      "public_sha256": "1464344774225c90efa9c16d6269c3c12337b2eb110827c3d781c8984f834afb"
+    },
+    {
+      "path": "formal/ClockAudit.lean",
+      "sha256": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9",
+      "public_sha256": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9"
     }
   ],
   "scope": "Selected mathematical sources with explicit namespace, import and helper-name changes for simultaneous imports. No private repository identifiers are included.",
@@ -222,6 +242,26 @@
     {
       "path": "formal/CycleMod3Audit.lean",
       "change": "Add exact public-cycle interface examples and axioms for the mod-3 adapter."
+    },
+    {
+      "path": "formal/CollatzResearch/NonThreeExclusions.lean",
+      "change": "Qualify the reviewed adapter import; mathematical signatures and proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/Fixed1024.lean",
+      "change": "Qualify the reviewed exclusion-module import; mathematical signatures and proof bodies are unchanged."
+    },
+    {
+      "path": "formal/CollatzResearch/ExactClock.lean",
+      "change": "Copy the independently reviewed exact-clock source byte for byte."
+    },
+    {
+      "path": "formal/CycleMod3Audit.lean",
+      "change": "Extend the public type checks to all nine new actual-cycle conclusions and audit all 94 mod-3 theorems."
+    },
+    {
+      "path": "formal/ClockAudit.lean",
+      "change": "Add full-type clock interfaces, first-time boundary examples and all 19 selected axiom outputs."
     }
   ]
 }

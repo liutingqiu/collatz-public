@@ -16,3 +16,6 @@
 'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SixSevenOddCycle.no_cycle_exactly_six_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SixSevenOddCycle.no_cycle_exactly_seven_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NonThreeExclusions.actual_cycle_new_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.ExactTime.first_descent_exact' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.ExactTime.first_one_exact' depends on axioms: [propext, Quot.sound]

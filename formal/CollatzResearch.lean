@@ -24,3 +24,6 @@ import CollatzResearch.RawShortcutBridge
 import CollatzResearch.DistinctProduct
 import CollatzResearch.CycleMod3Adapter
 import CollatzResearch.CycleMod3RunIntervals
+import CollatzResearch.NonThreeExclusions
+import CollatzResearch.Fixed1024
+import CollatzResearch.ExactClock

@@ -16,3 +16,6 @@ import CollatzResearch
 #print axioms FiveProductConstruction.no_shortcut_cycle_five_odds
 #print axioms SixSevenOddCycle.no_cycle_exactly_six_odds
 #print axioms SixSevenOddCycle.no_cycle_exactly_seven_odds
+#print axioms NonThreeExclusions.actual_cycle_new_constraints
+#print axioms CollatzResearch.ExactTime.first_descent_exact
+#print axioms CollatzResearch.ExactTime.first_one_exact

@@ -32,6 +32,11 @@
       "log": "cycle-mod3-arithmetic.log"
     },
     {
+      "command": "python3 scripts/check_clock_results.py --lean-bin <toolchain>",
+      "exit_code": 0,
+      "log": "clock-check.log"
+    },
+    {
       "command": "python3 scripts/check_word_results.py",
       "exit_code": 0,
       "log": "word-check.log"
@@ -68,7 +73,8 @@
     }
   ],
   "source_sha256": {
-    "formal/Audit.lean": "6826f1217dc2f426e7610992db0a96b7c33758392a6d7a9e04acc6ef357ecb45",
+    "formal/Audit.lean": "92a5d9c107ef6ad3fa327eef29a3825ead528a6842f2231812f53ada9095f270",
+    "formal/ClockAudit.lean": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9",
     "formal/CollatzResearch/Basic.lean": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
     "formal/CollatzResearch/Cycle.lean": "6c5b17ca71cb1a874a9b4bbdf495e68ef3fb428912191cef2237bde34619a6ff",
     "formal/CollatzResearch/CycleApprox.lean": "fe5a8e4bcd6e9e595405c978d18e3cfc42ef8c00183283295e7428ff38012a8c",
@@ -81,12 +87,15 @@
     "formal/CollatzResearch/CycleWordInterface.lean": "e1fe2c75821f326a4abdfaa33b9950a31b421a28680f87a3d48cc7f4cdf22cb8",
     "formal/CollatzResearch/CycleWordReverse.lean": "4993090070f95f85eb6bd953a7b08c57ad3720ab701d0d297fa41e92ae9145a1",
     "formal/CollatzResearch/DistinctProduct.lean": "6c8bf50e6a735f40194bc19454fbbd74b1e93aa6b76c2a7e1b5210c41ebec164",
+    "formal/CollatzResearch/ExactClock.lean": "1464344774225c90efa9c16d6269c3c12337b2eb110827c3d781c8984f834afb",
     "formal/CollatzResearch/FiniteRange.lean": "f14c6e069c43ee8d7919c21f3aa25a1fee45984ad6def3a820a4e6e348ca3069",
     "formal/CollatzResearch/FiveProduct.lean": "5b3a73f054fb0809bf30bf84a5ffdca549faa81a87fb5e781ecdb601d8f6e78e",
     "formal/CollatzResearch/FiveShortcut.lean": "8fe1e06baf9fb85ab7cade7fecf7aebb57a2b9a8de77997288cfa569c2a7f111",
     "formal/CollatzResearch/FiveSumEight.lean": "d21f5eeb663cf370fe5851e8c59eb59264c81842e403ee2995cd541da23a33b8",
+    "formal/CollatzResearch/Fixed1024.lean": "515733b5d4b8740b6086e521712ab265289f413677bbdc7767a8c0f9dc967ed8",
     "formal/CollatzResearch/MeasureObstructions.lean": "4c6f96ac75795a630b305cfbe99593b19233d696057340ec37068999d1d87310",
     "formal/CollatzResearch/Mersenne.lean": "e5ee806a199779c3a68c5f439368211137736d01cbdfe36c50f40fe247f33e2f",
+    "formal/CollatzResearch/NonThreeExclusions.lean": "4d1d193ffd9885415ea087cd79e19d793a37a149766003afcb022838e4daedc0",
     "formal/CollatzResearch/Obstruction.lean": "9c586297a516ac738165b8ece702fdd28c17cf8a65ea797ea9972825dc9b5124",
     "formal/CollatzResearch/OddCycleBridge.lean": "584a04f3ba41a3d9eb07cf92af99fd1ddb9c62b7bb57326db19c139356699a64",
     "formal/CollatzResearch/RawShortcutBridge.lean": "66558f944ffab8d939446385f5e3cf5210af82c365ce8c0b9bd8f9f4b080862a",
@@ -95,14 +104,14 @@
     "formal/CollatzResearch/SixSevenOddCycle.lean": "73a2f826cdf548543efce539d4aa06450624c775b8330eb627c62c0aff696cb4",
     "formal/CollatzResearch/Syracuse.lean": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c",
     "formal/CollatzResearch/ValuationCover.lean": "2ac79382ea6ee4fcd55f1ab9d53d13865305d70bf10802271ca294ae7e05cc71",
-    "formal/CollatzResearch.lean": "cfc9b7168330a671c4b2502d579bf147a5860d713b905d8eb01cab8120261131",
+    "formal/CollatzResearch.lean": "cfc6fa2ab18f50ad258c6d0c8d27406098f0179063856ee2f118a510966f4a16",
     "formal/CycleAudit.lean": "f54d8cb37d087c83c578dd170c0fadd06d48754bc0109440bd30d008f190189f",
-    "formal/CycleMod3Audit.lean": "372050a01b700dd43354a2b14c9634a7f7984f13107538234d36fbc7fcaf92c0",
+    "formal/CycleMod3Audit.lean": "63fb8be306787d8b955c0fb26fbe9df90718264ad34318409899cb5170cfeea4",
     "formal/WordAudit.lean": "b2ab82005b7cb53c45fa6f58c483444837edd448b1471a58c90a718f17945ae0",
     "formal/lakefile.lean": "66c297531bc1ecffbf847727ea624af8dc5ab506eee6353b0e5dbb401f9bffdb"
   },
   "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
-  "clean_lean_build": true,
+  "clean_lean_build": false,
   "native_reduction_in_audited_dependencies": true,
   "python_version": "3.14.4"
 }

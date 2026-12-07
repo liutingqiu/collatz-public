@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "trust_level": 0,
+  "fresh_project_dependency_build": true,
+  "project_modules_rebuilt": 3,
+  "steps": [
+    {
+      "command": "lean --trust=0 --version",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/Syracuse.olean CollatzResearch/Syracuse.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 -o <build>/CollatzResearch/ExactClock.olean CollatzResearch/ExactClock.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "lean --trust=0 ClockAudit.lean",
+      "exit_code": 0
+    }
+  ],
+  "source_sha256": {
+    "formal/CollatzResearch/Basic.lean": "3e44d58d0c592e5d71a6ee31900de17bd8fa388b35f579788925d7bdbad2da41",
+    "formal/CollatzResearch/Syracuse.lean": "fcfdbcbda5fd5b7e25220b3076557179cb5c58bd4d22388b3a817fb2b5a76c5c",
+    "formal/CollatzResearch/ExactClock.lean": "1464344774225c90efa9c16d6269c3c12337b2eb110827c3d781c8984f834afb",
+    "formal/ClockAudit.lean": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9"
+  },
+  "expected_axioms_sha256": "45c5d0483a2471e5bd89db6ff869f8e271b143560486587206922775562bd768",
+  "scope": "Exact raw/shortcut clock and first-time transfer with explicit premises; no unconditional convergence claim.",
+  "lean_version": "Lean (version 4.19.0, <platform>, commit 6caaee842e94, Release)",
+  "audited_declarations": 19,
+  "source_files_unchanged": true,
+  "axioms": {
+    "CollatzResearch.ExactTime.rawCost_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.oddCount_le": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_eq": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.step_eq_raw_cost": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.exact_clock": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_add": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_succ": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_mono": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.rawClock_lt_reflect": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.raw_time_decomposition": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.inserted_peak": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.first_descent_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.first_one_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.raw_convergence_of_descent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.ExactTime.global_raw_shortcut_equivalence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.convergence_iff_eventual_descent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzResearch.rawReachesOne_iff_reachesOne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

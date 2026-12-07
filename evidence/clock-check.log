@@ -1,0 +1,5 @@
+lean --trust=0 --version: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Syracuse.olean CollatzResearch/Syracuse.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/ExactClock.olean CollatzResearch/ExactClock.lean: exit 0
+lean --trust=0 ClockAudit.lean: exit 0

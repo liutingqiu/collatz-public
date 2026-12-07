@@ -1,0 +1,83 @@
+{
+  "CollatzResearch.ExactTime.exact_clock": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.first_descent_exact": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.first_one_exact": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.global_raw_shortcut_equivalence": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.inserted_peak": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.oddCount_le": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_add": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_eq": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_lt_reflect": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_mono": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_strict": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawClock_succ": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.rawCost_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.raw_convergence_of_descent": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.raw_time_decomposition": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.ExactTime.step_eq_raw_cost": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.convergence_iff_eventual_descent": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzResearch.rawReachesOne_iff_reachesOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

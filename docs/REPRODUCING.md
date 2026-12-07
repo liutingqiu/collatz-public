@@ -29,12 +29,18 @@ python3 scripts/check_cycle_results.py
 同样可用 `--lean-bin` 指定固定工具链。运行成功后查看 `evidence/cycle-validation.json`、`cycle-rebuild.log` 和 `cycle-axioms.log`；失败报告不能作为通过证据。
 
 模 3 周期适配器另由 `scripts/check_mod3_results.py` 在新目录以 `--trust=0`
-重建八个依赖模块，并审计三个新增数学模块的全部 64 条公开定理。
+重建十个依赖模块，并审计五个模 3 数学模块的全部 94 条公开定理。
 `scripts/verify_mod3_certificate.py` 独立重算其固定整数证书，检查 32 个参数点、
 64 个包络和 22 个归纳基例。完整验证流程会调用两者；结果见
 `evidence/cycle-mod3-validation.json`、`cycle-mod3-rebuild.log`、
 `cycle-mod3-axioms.log` 和 `cycle-mod3-arithmetic.log`。全参数数学论证见
 `docs/MOD3_PRODUCTS.md`，不能用这些固定计算替代它。
+
+`scripts/check_clock_results.py` 对精确时钟的三个项目依赖模块单独作全新
+`--trust=0` 重建，并核对 17 条新增定理与两条已有归约的完整公理集合。
+`formal/ClockAudit.lean` 检查首次时刻前提、全部原始时刻分解及起点 1、3 的
+具体边界。完整流程也会调用此检查器；记录见 `evidence/clock-validation.json`、
+`clock-rebuild.log`、`clock-axioms.log`，数学范围见 `docs/CLOCKS.md`。
 
 生成的完整证书和 Lake 构建树不提交到 Git。读者可以用相同代码重新生成，并核对摘要中的数量和密度。精确余数类的有限深度覆盖依然不是 Collatz 猜想的证明。
 
