@@ -18,6 +18,7 @@ T(n) = (3*n + 1) / 2  当 n 为奇数
 - [模 3 排序乘积与周期接口](docs/MOD3_PRODUCTS.md)：实际周期适配、限定排除区域、精确整数证书和包络的限制。
 - [周期字整除编码与映射桥接](docs/WORD_INTERFACES.md)：周期字的正反向整除接口、最小周期边界和原始映射桥接。
 - [原始映射与 shortcut 的精确时钟](docs/CLOCKS.md)：全部原始时刻的覆盖、首次下降和首次到 1 的条件性时间对应。
+- [固定分母前缀与尾部最小值](docs/PREFIX_AND_TAILS.md)：有限前缀碰撞排除，以及保留实际轨道无重复前提的全尺度桥。
 - [局部高度界与整数接口](docs/LOCAL_INTEGER_LIMITS.md)：已审书面推导、受限整数压缩及有理松弛的限制。
 - [复现说明](docs/REPRODUCING.md)：固定工具链、构建方式和独立证书核验。
 - [验证记录](evidence/README.md)：本次实际执行的结果与信任边界。

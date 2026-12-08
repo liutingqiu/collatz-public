@@ -1,0 +1,57 @@
+$ python3 -B scripts/check_prefix_tail_results.py
+lean --trust=0 --version: exit 0
+lean --trust=0 --githash: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Basic.olean CollatzResearch/Basic.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/Cycle.olean CollatzResearch/Cycle.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/PrefixDivisibility.olean CollatzResearch/PrefixDivisibility.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/FixedDenominatorCollision.olean CollatzResearch/FixedDenominatorCollision.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/SignedTailMinimum.olean CollatzResearch/SignedTailMinimum.lean: exit 0
+lean --trust=0 -o <build>/CollatzResearch/SignedTailControls.olean CollatzResearch/SignedTailControls.lean: exit 0
+lean --trust=0 PrefixTailAudit.lean: exit 0
+
+$ lake build CollatzResearch
+ℹ [16/36] Replayed CollatzResearch.FiveSumEight
+info: ././././CollatzResearch/FiveSumEight.lean:50:0: 'FiveProductPreflight.no_positive_composition_sum_eight' depends on axioms: [propext, Quot.sound]
+ℹ [17/36] Replayed CollatzResearch.FiveProduct
+info: ././././CollatzResearch/FiveProduct.lean:145:0: 'FiveProductConstruction.product_power_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:146:0: 'FiveProductConstruction.exponent_sum_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:147:0: 'FiveProductConstruction.affine_closing' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:148:0: 'FiveProductConstruction.no_closed_chain_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveProduct.lean:149:0: 'FiveProductConstruction.positive_odd_closed_chain_contains_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [18/36] Replayed CollatzResearch.FiveShortcut
+info: ././././CollatzResearch/FiveShortcut.lean:173:0: 'FiveProductConstruction.shortcut_run_interval' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:174:0: 'FiveProductConstruction.no_one_at_length_gt_two' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:175:0: 'FiveProductConstruction.no_five_odds_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/FiveShortcut.lean:176:0: 'FiveProductConstruction.no_shortcut_cycle_five_odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/36] Replayed CollatzResearch.RawShortcutBridge
+info: ././././CollatzResearch/RawShortcutBridge.lean:34:0: 'RawShortcutBridge.pointwise_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:35:0: 'RawShortcutBridge.universal_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:36:0: 'RawShortcutBridge.odd_step_clock' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/RawShortcutBridge.lean:37:0: 'RawShortcutBridge.even_step_clock' does not depend on any axioms
+ℹ [25/36] Replayed CollatzResearch.DistinctProduct
+info: ././././CollatzResearch/DistinctProduct.lean:252:0: 'DistinctOddProduct.sorted_product_bound' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/DistinctProduct.lean:253:0: 'DistinctOddProduct.interface_power_bound' depends on axioms: [propext, Quot.sound]
+info: ././././CollatzResearch/DistinctProduct.lean:254:0: 'DistinctOddProduct.cone_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/DistinctProduct.lean:255:0: 'DistinctOddProduct.no_sorted_product_in_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/DistinctProduct.lean:256:0: 'DistinctOddProduct.no_sorted_product_six_to_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././CollatzResearch/DistinctProduct.lean:257:0: 'DistinctOddProduct.envelope_saturated' depends on axioms: [propext, Quot.sound]
+✔ [31/36] Built CollatzResearch.PrefixDivisibility
+✔ [32/36] Built CollatzResearch.FixedDenominatorCollision
+✔ [33/36] Built CollatzResearch.SignedTailMinimum
+✔ [34/36] Built CollatzResearch.SignedTailControls
+✔ [35/36] Built CollatzResearch
+Build completed successfully.
+
+$ python3 -B scripts/verify_certificates.py --out .artifacts/residue-depth-24
+{
+  "verified": true,
+  "certificate_count": 81119,
+  "frontier_count": 286581,
+  "max_depth": 24,
+  "partition": "disjoint and exhaustive over every residue modulo 2^max_depth",
+  "unresolved_density": "286581/16777216",
+  "all_odd_obstruction_present": true,
+  "scope": "exact finite residue computation, not a proof of Collatz and not Lean-verified"
+}

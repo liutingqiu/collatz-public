@@ -42,6 +42,14 @@ python3 scripts/check_cycle_results.py
 具体边界。完整流程也会调用此检查器；记录见 `evidence/clock-validation.json`、
 `clock-rebuild.log`、`clock-axioms.log`，数学范围见 `docs/CLOCKS.md`。
 
+`scripts/check_prefix_tail_results.py` 在新目录以 `--trust=0` 重建固定分母
+前缀与 signed 尾部最小值的六个项目依赖模块，并检查全部 48 条新增
+定理/控制的精确公理集合、七个完整最终接口，以及实际存储的 48 个证明值。
+同数目的错误证明值必须被拒绝。完整流程也调用该入口；独立运行方式为
+`python3 scripts/check_prefix_tail_results.py`，可用 `--lean-bin` 指定工具链。
+记录见 `evidence/prefix-tail-validation.json`、`prefix-tail-rebuild.log` 和
+`prefix-tail-axioms.log`。完整假设和条件性范围见 `docs/PREFIX_AND_TAILS.md`。
+
 生成的完整证书和 Lake 构建树不提交到 Git。读者可以用相同代码重新生成，并核对摘要中的数量和密度。精确余数类的有限深度覆盖依然不是 Collatz 猜想的证明。
 
 Lean 增量构建的成功与干净构建应分别记录。首次发布的证据必须来自没有继承旧 `.lake/` 的新目录。之后的日常更新按改动范围复核；需要重新做干净构建时，可在保留源码的全新检出目录执行同一命令。

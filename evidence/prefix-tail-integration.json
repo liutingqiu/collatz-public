@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "validation_mode": "Targeted validation for the new mathematical sources and root imports; preceding full validation was not rerun.",
+  "steps": [
+    {
+      "step": "prefix-tail-check",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/check_prefix_tail_results.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "step": "public-root-build",
+      "command": [
+        "lake",
+        "build",
+        "CollatzResearch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "step": "independent-certificate-check",
+      "command": [
+        "python3",
+        "-B",
+        "scripts/verify_certificates.py",
+        "--out",
+        ".artifacts/residue-depth-24"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "specialized_build": "Six project modules rebuilt from source in a fresh directory at --trust=0; standard toolchain libraries reused.",
+  "root_build": "Ordinary Lake integration build; project cache state was not recorded before this build.",
+  "certificate": "Existing depth-24 certificate independently rechecked, not regenerated; exact finite computation, not Lean verified.",
+  "new_theorems_audited": 48,
+  "final_interfaces_checked": 7,
+  "actual_proof_values_checked": 48,
+  "invalid_proof_values_rejected": 48,
+  "full_collatz_proof": false,
+  "source_sha256": {
+    "formal/CollatzResearch.lean": "d869d7931ce89b96e55a94131fc2f8efd8bba6940b968efe1da6a89a39aa02c7",
+    "formal/PrefixTailAudit.lean": "af190f34fe7a05dcd387fe70bb5d6e2656666b0cc4cda36544f2637754252de4",
+    "scripts/check_prefix_tail_results.py": "942e61c1c84f799672c6732dfafd0eab3dec683147b4649ae9f6870e83c3f6f0",
+    "scripts/validate_release.py": "8cb8e5fbf0cfb103db241f451c04ff586666fc922be5ca8eaf88878b491edd2e"
+  }
+}

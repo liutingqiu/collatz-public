@@ -1,0 +1,40 @@
+{
+  "review_date": "2026-12-08",
+  "review_kind": "Separate agent reviews of frozen mathematical sources; not human peer review or a novelty assessment.",
+  "prefix": {
+    "selected_mathematical_source_sha256": "c43deef0223cd80de4a43c274dbf74795a223b463769bc72381030c8e1e66410",
+    "verdict": "Accepted for the nine named finite-prefix theorems, with no unresolved objection inside that scope.",
+    "checked": [
+      "Independent fresh Lean 4.19.0 rebuild at trust level zero.",
+      "Complete types of all nine theorems compared with independently written propositions.",
+      "Actual stored theorem proof values checked, with dependency tracing and exact axiom comparison.",
+      "Actual numerator branches, prefix endpoints, signed differences, odd denominators, unreduced representations, zero and strict height boundaries."
+    ],
+    "retained_premises": [
+      "A common fixed d : Nat with d % 2 = 1.",
+      "Actual shared branches at times t < L, for natural-number numerators.",
+      "The collision theorem additionally requires a < 2^L and b < 2^L."
+    ],
+    "dependency_selection": "Only three complete divisibility lemmas used by these proofs are selected from the reviewed dependency source; no additional joint-spacing result is claimed."
+  },
+  "signed_tail": {
+    "selected_mathematical_source_sha256": "3f608f0a87821a7e72fa1ce6d36e8a5ad4e0fada82dc522bc5247d3733c700c8",
+    "verdict": "Accepted for the four stated actual-orbit roots, with no unresolved objection inside that scope.",
+    "checked": [
+      "Independent fresh Lean 4.19.0 rebuild at trust level zero.",
+      "All 26 main-module theorems and ten boundary controls reviewed; complete expected types and stored proof values checked.",
+      "Negative integer division, odd common rescaling, actual recursion, integer discreteness, last-low time, attained suffix minimum and the all-large-scales quantifiers."
+    ],
+    "retained_premises": [
+      "The recursion/bound and scale roots require d > 0 and d % 2 = 1.",
+      "Escape and scale roots require injectivity of the actual numerator orbit.",
+      "The selected-scale root additionally requires the initial magnitude to be strictly below d * 2^n."
+    ],
+    "not_formalized": [
+      "Real logarithm interpretation and a full external complexity-transfer argument.",
+      "General orbit injectivity, arbitrary nontrivial-cycle exclusion or escape exclusion."
+    ]
+  },
+  "public_integration": "Source-integrity records the explicit extraction, import and namespace packaging; the public checker separately rebuilds and audits the resulting source.",
+  "full_collatz_proof": false
+}

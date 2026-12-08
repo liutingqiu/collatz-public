@@ -1,0 +1,311 @@
+CollatzResearch.FixedDenominatorCollision.numeratorStep (d p : Nat) : Nat
+CollatzResearch.FixedDenominatorCollision.SharedParity (d L a b : Nat) : Prop
+CollatzResearch.FixedDenominatorCollision.oddSteps (d : Nat) : Nat → Nat → Nat
+CollatzResearch.SignedTailMinimum.signedStep (d : Nat) (a : Int) : Int
+CollatzResearch.SignedTailMinimum.orbit (d : Nat) (a : Int) : Nat → Int
+CollatzResearch.FixedDenominatorCollision.numeratorStep_one (p : Nat) :
+  CollatzResearch.FixedDenominatorCollision.numeratorStep 1 p = CollatzResearch.step p
+CollatzResearch.FixedDenominatorCollision.even_step_double {d p : Nat} (hp : p % 2 = 0) :
+  CollatzResearch.FixedDenominatorCollision.numeratorStep d p * 2 = p
+CollatzResearch.FixedDenominatorCollision.odd_step_double {d p : Nat} (hd : d % 2 = 1) (hp : p % 2 = 1) :
+  CollatzResearch.FixedDenominatorCollision.numeratorStep d p * 2 = 3 * p + d
+CollatzResearch.FixedDenominatorCollision.sharedParity_tail {d L a b : Nat}
+  (hab : CollatzResearch.FixedDenominatorCollision.SharedParity d (L + 1) a b) :
+  CollatzResearch.FixedDenominatorCollision.SharedParity d L
+    (CollatzResearch.FixedDenominatorCollision.numeratorStep d a)
+    (CollatzResearch.FixedDenominatorCollision.numeratorStep d b)
+CollatzResearch.FixedDenominatorCollision.step_difference {d a b : Nat} (hd : d % 2 = 1) (hab : a % 2 = b % 2) :
+  2 *
+      (↑(CollatzResearch.FixedDenominatorCollision.numeratorStep d a) -
+        ↑(CollatzResearch.FixedDenominatorCollision.numeratorStep d b)) =
+    ↑(3 ^ (a % 2)) * (↑a - ↑b)
+CollatzResearch.FixedDenominatorCollision.shared_oddSteps_eq {d L a b : Nat}
+  (hab : CollatzResearch.FixedDenominatorCollision.SharedParity d L a b) :
+  CollatzResearch.FixedDenominatorCollision.oddSteps d L a = CollatzResearch.FixedDenominatorCollision.oddSteps d L b
+CollatzResearch.FixedDenominatorCollision.shared_word_difference {d L a b : Nat} (hd : d % 2 = 1)
+  (hab : CollatzResearch.FixedDenominatorCollision.SharedParity d L a b) :
+  ↑(2 ^ L) *
+      (↑(CollatzResearch.iter (CollatzResearch.FixedDenominatorCollision.numeratorStep d) L a) -
+        ↑(CollatzResearch.iter (CollatzResearch.FixedDenominatorCollision.numeratorStep d) L b)) =
+    ↑(3 ^ CollatzResearch.FixedDenominatorCollision.oddSteps d L a) * (↑a - ↑b)
+CollatzResearch.FixedDenominatorCollision.shared_future_two_dvd {d L a b : Nat} (hd : d % 2 = 1)
+  (hab : CollatzResearch.FixedDenominatorCollision.SharedParity d L a b) : ↑(2 ^ L) ∣ ↑a - ↑b
+CollatzResearch.FixedDenominatorCollision.equal_of_shared_prefix_of_lt {d L a b : Nat} (hd : d % 2 = 1)
+  (hab :
+    ∀ (t : Nat),
+      t < L →
+        CollatzResearch.iter (CollatzResearch.FixedDenominatorCollision.numeratorStep d) t a % 2 =
+          CollatzResearch.iter (CollatzResearch.FixedDenominatorCollision.numeratorStep d) t b % 2)
+  (ha : a < 2 ^ L) (hb : b < 2 ^ L) : a = b
+CollatzResearch.SignedTailMinimum.signedStep_one (a : Int) :
+  CollatzResearch.SignedTailMinimum.signedStep 1 a = CollatzResearch.SignedTailMinimum.signedShortcut a
+CollatzResearch.SignedTailMinimum.orbit_zero (d : Nat) (a : Int) : CollatzResearch.SignedTailMinimum.orbit d a 0 = a
+CollatzResearch.SignedTailMinimum.orbit_succ (d : Nat) (a : Int) (t : Nat) :
+  CollatzResearch.SignedTailMinimum.orbit d a (t + 1) =
+    CollatzResearch.SignedTailMinimum.signedStep d (CollatzResearch.SignedTailMinimum.orbit d a t)
+CollatzResearch.SignedTailMinimum.orbit_add (d : Nat) (a : Int) (s t : Nat) :
+  CollatzResearch.SignedTailMinimum.orbit d a (s + t) =
+    CollatzResearch.SignedTailMinimum.orbit d (CollatzResearch.SignedTailMinimum.orbit d a s) t
+CollatzResearch.SignedTailMinimum.even_branch_exact {d : Nat} {a : Int} (ha : a % 2 = 0) :
+  2 * CollatzResearch.SignedTailMinimum.signedStep d a = a
+CollatzResearch.SignedTailMinimum.odd_branch_divisible {d : Nat} {a : Int} (hd : d % 2 = 1) (ha : a % 2 ≠ 0) :
+  (3 * a + ↑d) % 2 = 0
+CollatzResearch.SignedTailMinimum.odd_branch_exact {d : Nat} {a : Int} (hd : d % 2 = 1) (ha : a % 2 ≠ 0) :
+  2 * CollatzResearch.SignedTailMinimum.signedStep d a = 3 * a + ↑d
+CollatzResearch.SignedTailMinimum.signed_branch_semantics (d : Nat) (a : Int) (hd : d % 2 = 1) :
+  (a % 2 = 0 → 2 ∣ a) ∧
+    (a % 2 ≠ 0 → 2 ∣ 3 * a + ↑d) ∧
+      2 * CollatzResearch.SignedTailMinimum.signedStep d a = if a % 2 = 0 then a else 3 * a + ↑d
+CollatzResearch.SignedTailMinimum.signedStep_magnitude (d : Nat) (a : Int) (hd : d % 2 = 1) :
+  2 * (CollatzResearch.SignedTailMinimum.signedStep d a).natAbs ≤ 3 * a.natAbs + d
+CollatzResearch.SignedTailMinimum.actual_orbit_recursion_and_bound (d : Nat) (a : Int) (hdpos : 0 < d)
+  (hdodd : d % 2 = 1) (t : Nat) :
+  0 < d ∧
+    (2 * CollatzResearch.SignedTailMinimum.orbit d a (t + 1) =
+        if CollatzResearch.SignedTailMinimum.orbit d a t % 2 = 0 then CollatzResearch.SignedTailMinimum.orbit d a t
+        else 3 * CollatzResearch.SignedTailMinimum.orbit d a t + ↑d) ∧
+      2 * (CollatzResearch.SignedTailMinimum.orbit d a (t + 1)).natAbs ≤
+        3 * (CollatzResearch.SignedTailMinimum.orbit d a t).natAbs + d
+CollatzResearch.SignedTailMinimum.signedShortcut_recursion_and_bound (a : Int) (t : Nat) :
+  CollatzResearch.SignedTailMinimum.orbit 1 a (t + 1) =
+      CollatzResearch.SignedTailMinimum.signedShortcut (CollatzResearch.SignedTailMinimum.orbit 1 a t) ∧
+    2 * (CollatzResearch.SignedTailMinimum.orbit 1 a (t + 1)).natAbs ≤
+      3 * (CollatzResearch.SignedTailMinimum.orbit 1 a t).natAbs + 1
+CollatzResearch.SignedTailMinimum.signedStep_one_nat (p : Nat) :
+  CollatzResearch.SignedTailMinimum.signedStep 1 ↑p = ↑(if p % 2 = 0 then p / 2 else (3 * p + 1) / 2)
+CollatzResearch.SignedTailMinimum.tail_minimum_restart (d : Nat) (a : Int) (s : Nat)
+  (hmin :
+    ∀ (t : Nat),
+      s ≤ t →
+        (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ≤ (CollatzResearch.SignedTailMinimum.orbit d a t).natAbs)
+  (k : Nat) :
+  (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ≤
+    (CollatzResearch.SignedTailMinimum.orbit d (CollatzResearch.SignedTailMinimum.orbit d a s) k).natAbs
+CollatzResearch.SignedTailMinimum.signedStep_odd_rescale (d c : Nat) (a : Int) (hdodd : d % 2 = 1) (hcodd : c % 2 = 1) :
+  CollatzResearch.SignedTailMinimum.signedStep (c * d) (↑c * a) = ↑c * CollatzResearch.SignedTailMinimum.signedStep d a
+CollatzResearch.SignedTailMinimum.orbit_odd_rescale (d c : Nat) (a : Int) (hdodd : d % 2 = 1) (hcodd : c % 2 = 1)
+  (t : Nat) :
+  CollatzResearch.SignedTailMinimum.orbit (c * d) (↑c * a) t = ↑c * CollatzResearch.SignedTailMinimum.orbit d a t
+CollatzResearch.SignedTailMinimum.eventually_avoids_integer (f : Nat → Int) (hinj : ∀ (i j : Nat), f i = f j → i = j)
+  (z : Int) : ∃ T, ∀ (t : Nat), T ≤ t → f t ≠ z
+CollatzResearch.SignedTailMinimum.injective_integer_escape (f : Nat → Int) (hinj : ∀ (i j : Nat), f i = f j → i = j)
+  (B : Nat) : ∃ T, ∀ (t : Nat), T ≤ t → B ≤ (f t).natAbs
+CollatzResearch.SignedTailMinimum.actual_orbit_escape (d : Nat) (a : Int)
+  (hinj :
+    ∀ (i j : Nat),
+      CollatzResearch.SignedTailMinimum.orbit d a i = CollatzResearch.SignedTailMinimum.orbit d a j → i = j)
+  (B : Nat) : ∃ T, ∀ (t : Nat), T ≤ t → B ≤ (CollatzResearch.SignedTailMinimum.orbit d a t).natAbs
+CollatzResearch.SignedTailMinimum.exists_least_nat (P : Nat → Prop) (hex : ∃ n, P n) :
+  ∃ m, P m ∧ ∀ (k : Nat), P k → m ≤ k
+CollatzResearch.SignedTailMinimum.last_low_time (m : Nat → Nat) (H : Nat) (hstart : m 0 < H)
+  (heventual : ∃ T, ∀ (t : Nat), T ≤ t → H ≤ m t) : ∃ u, m u < H ∧ ∀ (t : Nat), u + 1 ≤ t → H ≤ m t
+CollatzResearch.SignedTailMinimum.suffix_minimum (m : Nat → Nat) (T : Nat) :
+  ∃ s, T ≤ s ∧ m s ≤ m T ∧ ∀ (t : Nat), T ≤ t → m s ≤ m t
+CollatzResearch.SignedTailMinimum.pow_two_pos (n : Nat) : 0 < 2 ^ n
+CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_at_scale (d : Nat) (a : Int) (hdpos : 0 < d)
+  (hdodd : d % 2 = 1)
+  (hinj :
+    ∀ (i j : Nat),
+      CollatzResearch.SignedTailMinimum.orbit d a i = CollatzResearch.SignedTailMinimum.orbit d a j → i = j)
+  (n : Nat) (hstart : a.natAbs < d * 2 ^ n) :
+  ∃ s,
+    d * 2 ^ n ≤ (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ∧
+      (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs < d * 2 ^ (n + 1) ∧
+        ∀ (t : Nat),
+          s ≤ t →
+            (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ≤
+              (CollatzResearch.SignedTailMinimum.orbit d a t).natAbs
+CollatzResearch.SignedTailMinimum.index_lt_pow_two (n : Nat) : n < 2 ^ n
+CollatzResearch.SignedTailMinimum.pow_two_mono {m n : Nat} (hmn : m ≤ n) : 2 ^ m ≤ 2 ^ n
+CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_all_large_scales (d : Nat) (a : Int) (hdpos : 0 < d)
+  (hdodd : d % 2 = 1)
+  (hinj :
+    ∀ (i j : Nat),
+      CollatzResearch.SignedTailMinimum.orbit d a i = CollatzResearch.SignedTailMinimum.orbit d a j → i = j) :
+  ∃ n₀,
+    ∀ (n : Nat),
+      n₀ ≤ n →
+        ∃ s,
+          d * 2 ^ n ≤ (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ∧
+            (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs < d * 2 ^ (n + 1) ∧
+              ∀ (t : Nat),
+                s ≤ t →
+                  (CollatzResearch.SignedTailMinimum.orbit d a s).natAbs ≤
+                    (CollatzResearch.SignedTailMinimum.orbit d a t).natAbs
+CollatzResearch.SignedTailMinimum.Controls.negative_states :
+  -5 % 2 = 1 ∧
+    CollatzResearch.SignedTailMinimum.signedStep 1 (-5) = -7 ∧
+      CollatzResearch.SignedTailMinimum.signedStep 1 (-3) = -4 ∧
+        CollatzResearch.SignedTailMinimum.signedStep 1 (-2) = -1
+CollatzResearch.SignedTailMinimum.Controls.zero_state (d t : Nat) : CollatzResearch.SignedTailMinimum.orbit d 0 t = 0
+CollatzResearch.SignedTailMinimum.Controls.divisible_by_three_unreduced :
+  CollatzResearch.SignedTailMinimum.signedStep 3 9 = 15 ∧
+    CollatzResearch.SignedTailMinimum.signedStep 3 (-9) = -12 ∧
+      CollatzResearch.SignedTailMinimum.signedStep 9 (-9) = -9 ∧ CollatzResearch.SignedTailMinimum.orbit 3 9 3 = 12
+CollatzResearch.SignedTailMinimum.Controls.denominator_one_cycle :
+  CollatzResearch.SignedTailMinimum.orbit 1 1 1 = 2 ∧ CollatzResearch.SignedTailMinimum.orbit 1 1 2 = 1
+CollatzResearch.SignedTailMinimum.Controls.negative_fixed_point :
+  CollatzResearch.SignedTailMinimum.orbit 1 (-1) 0 = CollatzResearch.SignedTailMinimum.orbit 1 (-1) 1
+CollatzResearch.SignedTailMinimum.Controls.even_denominator_fails :
+  2 * CollatzResearch.SignedTailMinimum.signedStep 2 1 ≠ 3 * 1 + 2
+CollatzResearch.SignedTailMinimum.Controls.nonreduced_actual_path (a : Int) (t : Nat) :
+  CollatzResearch.SignedTailMinimum.orbit 3 (3 * a) t = 3 * CollatzResearch.SignedTailMinimum.orbit 1 a t
+CollatzResearch.SignedTailMinimum.Controls.strict_scale_endpoints :
+  ¬3 < 3 * 2 ^ 0 ∧ 3 * 2 ^ 0 ≤ 3 ∧ 3 < 3 * 2 ^ (0 + 1) ∧ ¬6 < 3 * 2 ^ (0 + 1) ∧ 3 * 2 ^ 1 ≤ 6 ∧ 6 < 3 * 2 ^ (1 + 1)
+CollatzResearch.SignedTailMinimum.Controls.exit_bound_at_scale_zero (d M N : Nat) (hbelow : M < d)
+  (hstep : 2 * N ≤ 3 * M + d) : N < 2 * d
+CollatzResearch.SignedTailMinimum.Controls.suffix_minimum_without_escape :
+  ∃ s, 0 ≤ s ∧ s + 7 ≤ 7 ∧ ∀ (t : Nat), 0 ≤ t → s + 7 ≤ t + 7
+CollatzResearch.JointSpacing.nat_dvd_int_iff (m : Nat) (z : Int) : ↑m ∣ z ↔ m ∣ z.natAbs
+CollatzResearch.JointSpacing.cancel_coprime_nat {m k z : Nat} (hcop : m.gcd k = 1) (hdvd : m ∣ k * z) : m ∣ z
+CollatzResearch.JointSpacing.cancel_coprime_int {m k : Nat} {z : Int} (hcop : m.gcd k = 1) (hdvd : ↑m ∣ ↑k * z) : ↑m ∣ z
+'CollatzResearch.FixedDenominatorCollision.numeratorStep_one' does not depend on any axioms
+'CollatzResearch.FixedDenominatorCollision.even_step_double' depends on axioms: [propext]
+'CollatzResearch.FixedDenominatorCollision.odd_step_double' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.FixedDenominatorCollision.sharedParity_tail' does not depend on any axioms
+'CollatzResearch.FixedDenominatorCollision.step_difference' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.FixedDenominatorCollision.shared_oddSteps_eq' does not depend on any axioms
+'CollatzResearch.FixedDenominatorCollision.shared_word_difference' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.FixedDenominatorCollision.shared_future_two_dvd' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.FixedDenominatorCollision.equal_of_shared_prefix_of_lt' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signedStep_one' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.orbit_zero' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.orbit_succ' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.orbit_add' depends on axioms: [propext]
+'CollatzResearch.SignedTailMinimum.even_branch_exact' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.odd_branch_divisible' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.odd_branch_exact' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signed_branch_semantics' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signedStep_magnitude' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.actual_orbit_recursion_and_bound' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signedShortcut_recursion_and_bound' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signedStep_one_nat' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.tail_minimum_restart' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.signedStep_odd_rescale' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.orbit_odd_rescale' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.eventually_avoids_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.injective_integer_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.actual_orbit_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.exists_least_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.last_low_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.suffix_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.pow_two_pos' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_at_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResearch.SignedTailMinimum.index_lt_pow_two' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.pow_two_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_all_large_scales' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResearch.SignedTailMinimum.Controls.negative_states' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.zero_state' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.divisible_by_three_unreduced' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.denominator_one_cycle' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.negative_fixed_point' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.even_denominator_fails' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.nonreduced_actual_path' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.Controls.strict_scale_endpoints' does not depend on any axioms
+'CollatzResearch.SignedTailMinimum.Controls.exit_bound_at_scale_zero' depends on axioms: [propext, Quot.sound]
+'CollatzResearch.SignedTailMinimum.Controls.suffix_minimum_without_escape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResearch.JointSpacing.nat_dvd_int_iff' depends on axioms: [propext]
+'CollatzResearch.JointSpacing.cancel_coprime_nat' depends on axioms: [propext]
+'CollatzResearch.JointSpacing.cancel_coprime_int' depends on axioms: [propext]
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.numeratorStep_one
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.numeratorStep_one
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.even_step_double
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.even_step_double
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.odd_step_double
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.odd_step_double
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.sharedParity_tail
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.sharedParity_tail
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.step_difference
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.step_difference
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.shared_oddSteps_eq
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.shared_oddSteps_eq
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.shared_word_difference
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.shared_word_difference
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.shared_future_two_dvd
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.shared_future_two_dvd
+KERNEL_VALUE_OK CollatzResearch.FixedDenominatorCollision.equal_of_shared_prefix_of_lt
+INVALID_VALUE_REJECTED CollatzResearch.FixedDenominatorCollision.equal_of_shared_prefix_of_lt
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signedStep_one
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signedStep_one
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.orbit_zero
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.orbit_zero
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.orbit_succ
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.orbit_succ
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.orbit_add
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.orbit_add
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.even_branch_exact
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.even_branch_exact
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.odd_branch_divisible
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.odd_branch_divisible
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.odd_branch_exact
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.odd_branch_exact
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signed_branch_semantics
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signed_branch_semantics
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signedStep_magnitude
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signedStep_magnitude
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.actual_orbit_recursion_and_bound
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.actual_orbit_recursion_and_bound
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signedShortcut_recursion_and_bound
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signedShortcut_recursion_and_bound
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signedStep_one_nat
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signedStep_one_nat
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.tail_minimum_restart
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.tail_minimum_restart
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.signedStep_odd_rescale
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.signedStep_odd_rescale
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.orbit_odd_rescale
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.orbit_odd_rescale
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.eventually_avoids_integer
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.eventually_avoids_integer
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.injective_integer_escape
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.injective_integer_escape
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.actual_orbit_escape
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.actual_orbit_escape
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.exists_least_nat
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.exists_least_nat
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.last_low_time
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.last_low_time
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.suffix_minimum
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.suffix_minimum
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.pow_two_pos
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.pow_two_pos
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_at_scale
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_at_scale
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.index_lt_pow_two
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.index_lt_pow_two
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.pow_two_mono
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.pow_two_mono
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_all_large_scales
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_all_large_scales
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.negative_states
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.negative_states
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.zero_state
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.zero_state
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.divisible_by_three_unreduced
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.divisible_by_three_unreduced
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.denominator_one_cycle
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.denominator_one_cycle
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.negative_fixed_point
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.negative_fixed_point
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.even_denominator_fails
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.even_denominator_fails
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.nonreduced_actual_path
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.nonreduced_actual_path
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.strict_scale_endpoints
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.strict_scale_endpoints
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.exit_bound_at_scale_zero
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.exit_bound_at_scale_zero
+KERNEL_VALUE_OK CollatzResearch.SignedTailMinimum.Controls.suffix_minimum_without_escape
+INVALID_VALUE_REJECTED CollatzResearch.SignedTailMinimum.Controls.suffix_minimum_without_escape
+KERNEL_VALUE_OK CollatzResearch.JointSpacing.nat_dvd_int_iff
+INVALID_VALUE_REJECTED CollatzResearch.JointSpacing.nat_dvd_int_iff
+KERNEL_VALUE_OK CollatzResearch.JointSpacing.cancel_coprime_nat
+INVALID_VALUE_REJECTED CollatzResearch.JointSpacing.cancel_coprime_nat
+KERNEL_VALUE_OK CollatzResearch.JointSpacing.cancel_coprime_int
+INVALID_VALUE_REJECTED CollatzResearch.JointSpacing.cancel_coprime_int

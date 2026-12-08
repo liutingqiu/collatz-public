@@ -27,3 +27,6 @@ import CollatzResearch.CycleMod3RunIntervals
 import CollatzResearch.NonThreeExclusions
 import CollatzResearch.Fixed1024
 import CollatzResearch.ExactClock
+import CollatzResearch.FixedDenominatorCollision
+import CollatzResearch.SignedTailMinimum
+import CollatzResearch.SignedTailControls

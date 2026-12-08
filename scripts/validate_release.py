@@ -91,6 +91,8 @@ def main() -> int:
             'python3 scripts/verify_mod3_certificate.py', ROOT, 'cycle-mod3-arithmetic.log')
         run([sys.executable, 'scripts/check_clock_results.py', '--lean-bin', str(tool_bin)],
             'python3 scripts/check_clock_results.py --lean-bin <toolchain>', ROOT, 'clock-check.log')
+        run([sys.executable, 'scripts/check_prefix_tail_results.py', '--lean-bin', str(tool_bin)],
+            'python3 scripts/check_prefix_tail_results.py --lean-bin <toolchain>', ROOT, 'prefix-tail-check.log')
         run([sys.executable, 'scripts/check_word_results.py'],
             'python3 scripts/check_word_results.py', ROOT, 'word-check.log')
         run([sys.executable, 'scripts/check_word_replay.py'],

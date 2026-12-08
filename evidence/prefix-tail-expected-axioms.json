@@ -1,0 +1,160 @@
+{
+  "CollatzResearch.FixedDenominatorCollision.numeratorStep_one": [],
+  "CollatzResearch.FixedDenominatorCollision.even_step_double": [
+    "propext"
+  ],
+  "CollatzResearch.FixedDenominatorCollision.odd_step_double": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.FixedDenominatorCollision.sharedParity_tail": [],
+  "CollatzResearch.FixedDenominatorCollision.step_difference": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.FixedDenominatorCollision.shared_oddSteps_eq": [],
+  "CollatzResearch.FixedDenominatorCollision.shared_word_difference": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.FixedDenominatorCollision.shared_future_two_dvd": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.FixedDenominatorCollision.equal_of_shared_prefix_of_lt": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signedStep_one": [],
+  "CollatzResearch.SignedTailMinimum.orbit_zero": [],
+  "CollatzResearch.SignedTailMinimum.orbit_succ": [],
+  "CollatzResearch.SignedTailMinimum.orbit_add": [
+    "propext"
+  ],
+  "CollatzResearch.SignedTailMinimum.even_branch_exact": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.odd_branch_divisible": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.odd_branch_exact": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signed_branch_semantics": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signedStep_magnitude": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.actual_orbit_recursion_and_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signedShortcut_recursion_and_bound": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signedStep_one_nat": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.tail_minimum_restart": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.signedStep_odd_rescale": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.orbit_odd_rescale": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.eventually_avoids_integer": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.injective_integer_escape": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.actual_orbit_escape": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.exists_least_nat": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.last_low_time": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.suffix_minimum": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.pow_two_pos": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_at_scale": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.index_lt_pow_two": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.pow_two_mono": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.actual_orbit_tail_minimum_all_large_scales": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.SignedTailMinimum.Controls.negative_states": [],
+  "CollatzResearch.SignedTailMinimum.Controls.zero_state": [],
+  "CollatzResearch.SignedTailMinimum.Controls.divisible_by_three_unreduced": [],
+  "CollatzResearch.SignedTailMinimum.Controls.denominator_one_cycle": [],
+  "CollatzResearch.SignedTailMinimum.Controls.negative_fixed_point": [],
+  "CollatzResearch.SignedTailMinimum.Controls.even_denominator_fails": [],
+  "CollatzResearch.SignedTailMinimum.Controls.nonreduced_actual_path": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.Controls.strict_scale_endpoints": [],
+  "CollatzResearch.SignedTailMinimum.Controls.exit_bound_at_scale_zero": [
+    "propext",
+    "Quot.sound"
+  ],
+  "CollatzResearch.SignedTailMinimum.Controls.suffix_minimum_without_escape": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "CollatzResearch.JointSpacing.nat_dvd_int_iff": [
+    "propext"
+  ],
+  "CollatzResearch.JointSpacing.cancel_coprime_nat": [
+    "propext"
+  ],
+  "CollatzResearch.JointSpacing.cancel_coprime_int": [
+    "propext"
+  ]
+}

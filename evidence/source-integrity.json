@@ -179,6 +179,31 @@
       "path": "formal/ClockAudit.lean",
       "sha256": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9",
       "public_sha256": "0a839132f10322fa4e8d031cf02385b2f8fcd0de96707d239f7f7e98107e48d9"
+    },
+    {
+      "path": "formal/CollatzResearch/PrefixDivisibility.lean",
+      "sha256": "de133a8f61b0d099fd737dd923e493dda4f129a1065a8f40d875c2cb7a27dc6d",
+      "public_sha256": "b683c7db890e525046737fbc7147461bb27a5c8f7943b13cd76f3617d4671cc6"
+    },
+    {
+      "path": "formal/CollatzResearch/FixedDenominatorCollision.lean",
+      "sha256": "c43deef0223cd80de4a43c274dbf74795a223b463769bc72381030c8e1e66410",
+      "public_sha256": "84ffa74155221c5de47ac0503471182327b0df1ed0380787c17791924843b5ce"
+    },
+    {
+      "path": "formal/CollatzResearch/SignedTailMinimum.lean",
+      "sha256": "3f608f0a87821a7e72fa1ce6d36e8a5ad4e0fada82dc522bc5247d3733c700c8",
+      "public_sha256": "67adba2e1455bdcf808dd78c86af1560f7f23e319ea39e5d6a5a71e2b47a8053"
+    },
+    {
+      "path": "formal/CollatzResearch/SignedTailControls.lean",
+      "sha256": "8cce93f5774c6f29c38bbcd8205647985c7f9f263bc088f7312c580cce2a3d16",
+      "public_sha256": "f7e13f614cd91a35bb72425cc7fe89737988e8384bbf29138880a0dc426a2456"
+    },
+    {
+      "path": "formal/PrefixTailAudit.lean",
+      "sha256": "af190f34fe7a05dcd387fe70bb5d6e2656666b0cc4cda36544f2637754252de4",
+      "public_sha256": "af190f34fe7a05dcd387fe70bb5d6e2656666b0cc4cda36544f2637754252de4"
     }
   ],
   "scope": "Selected mathematical sources with explicit namespace, import and helper-name changes for simultaneous imports. No private repository identifiers are included.",
@@ -262,6 +287,22 @@
     {
       "path": "formal/ClockAudit.lean",
       "change": "Add full-type clock interfaces, first-time boundary examples and all 19 selected axiom outputs."
+    },
+    {
+      "path": "formal/CollatzResearch/PrefixDivisibility.lean",
+      "change": "Only nat_dvd_int_iff, cancel_coprime_nat and cancel_coprime_int; complete statements and proof bodies unchanged"
+    },
+    {
+      "path": "formal/CollatzResearch/FixedDenominatorCollision.lean",
+      "change": "import JointSpacing -> import CollatzResearch.PrefixDivisibility"
+    },
+    {
+      "path": "formal/CollatzResearch/SignedTailMinimum.lean",
+      "change": "Paper173.SignedTailMinimum -> CollatzResearch.SignedTailMinimum"
+    },
+    {
+      "path": "formal/CollatzResearch/SignedTailControls.lean",
+      "change": "import TailMinimum -> import CollatzResearch.SignedTailMinimum; Paper173.SignedTailMinimum -> CollatzResearch.SignedTailMinimum"
     }
   ]
 }
